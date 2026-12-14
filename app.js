@@ -12,6 +12,7 @@
     reads: 'ds_reads',
     notes: 'ds_notes',
     checks: 'ds_re_checks',
+    exDone: 'ds_ex_done',
     geminiKey: 'ds_gemini_key'
   };
 
@@ -21,11 +22,18 @@
     activeTag: '',
     scenarioId: STUDY.correlationScenarios[0].id,
     zoneId: STUDY.localZones[0].id,
-    aiTab: 'commands',
+    aiTab: 'exercises',
+    exLevel: 'all',
+    ytTopic: 'all',
+    aucDistrict: 'all',
+    edMedia: 'all',
+    edTopic: 'all',
+    edView: 'list',
     bookmarks: loadJson(LS.bookmarks, {}),
     reads: loadJson(LS.reads, {}),
     notes: loadJson(LS.notes, {}),
-    checks: loadJson(LS.checks, {})
+    checks: loadJson(LS.checks, {}),
+    exDone: loadJson(LS.exDone, {})
   };
 
   function loadJson(key, fallback) {
@@ -493,6 +501,82 @@
     });
   }
 
+  // ---------- Section 2B: Auction Radar (금천·관악 경매) ----------
+  function renderAuctions() {
+    const all = DATA.auctions || [];
+    const dists = ['all', '금천구', '관악구', '서울 서남권'];
+    const labels = { all: '전체', '금천구': '금천구', '관악구': '관악구', '서울 서남권': '서울 서남권' };
+
+    const bar = document.getElementById('auctionDistrictTabs');
+    bar.innerHTML = dists.map(d => {
+      const cnt = d === 'all' ? all.length : all.filter(x => x.district === d).length;
+      return `<button class="mini-pill ${state.aucDistrict === d ? 'active' : ''}" data-adist="${escapeHtml(d)}">${labels[d]} (${cnt})</button>`;
+    }).join('');
+    bar.querySelectorAll('.mini-pill').forEach(b => {
+      b.addEventListener('click', () => { state.aucDistrict = b.dataset.adist; renderAuctions(); });
+    });
+
+    const list = state.aucDistrict === 'all' ? all : all.filter(x => x.district === state.aucDistrict);
+    const feed = document.getElementById('auctionFeed');
+    if (!list.length) {
+      feed.innerHTML = '<div class="empty-state">해당 지역 경매 소식이 아직 없습니다. 우측 공식 경매 사이트에서 실시간 물건을 바로 조회해 보세요.</div>';
+    } else {
+      feed.innerHTML = list.slice(0, 7).map(a => {
+        const bm = !!state.bookmarks[a.id];
+        return `
+          <article class="auc-card">
+            <div class="auc-top">
+              <span class="pill pill-re">${escapeHtml(a.district)}</span>
+              <span class="news-time">${escapeHtml(relTime(a.ts))}</span>
+            </div>
+            <a class="auc-title" href="${escapeHtml(a.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.headline)}</a>
+            <div class="auc-meta">
+              <span>${escapeHtml(a.source)} · ${(a.tags || []).map(t => '#' + escapeHtml(t)).join(' ')}</span>
+              <button class="action-btn ${bm ? 'on' : ''}" data-auc-bm="${escapeHtml(a.id)}">${bm ? '★ 저장됨' : '☆ 북마크'}</button>
+            </div>
+          </article>`;
+      }).join('');
+      feed.querySelectorAll('[data-auc-bm]').forEach(b => {
+        b.addEventListener('click', () => {
+          const id = b.dataset.aucBm;
+          state.bookmarks[id] = !state.bookmarks[id];
+          saveJson(LS.bookmarks, state.bookmarks);
+          updateSavedCounter();
+          renderAuctions();
+        });
+      });
+    }
+
+    const ag = STUDY.auctionGuide;
+    document.getElementById('auctionGuideBox').innerHTML = `
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:8px">🏛️ 금천·관악 관할 법원</div>
+        <div class="court-grid">
+          ${ag.courts.map(c => `
+            <div class="court-box">
+              <div class="court-area">${escapeHtml(c.area)}</div>
+              <div class="court-name">${escapeHtml(c.court)}</div>
+              <div class="court-tip">${escapeHtml(c.tip)}</div>
+            </div>`).join('')}
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:8px">🔎 실시간 경매 물건 원클릭 조회</div>
+        <div class="shortcut-grid">
+          ${ag.shortcuts.map(s => `
+            <a class="shortcut-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
+              <div class="shortcut-name">${escapeHtml(s.name)} ↗</div>
+              <div class="shortcut-desc">${escapeHtml(s.desc)}</div>
+            </a>`).join('')}
+        </div>
+      </div>
+      <div class="auc-checks">
+        <h4>⚠️ 경매 입찰 전 권리분석 5대 체크</h4>
+        <ul>${ag.checks.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+      </div>
+    `;
+  }
+
   // ---------- Section 3: AI & Antigravity Mastery ----------
   function copyText(text, label = '프롬프트가 복사되었습니다!') {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -535,7 +619,116 @@
     });
 
     const box = document.getElementById('aiTabContent');
-    if (state.aiTab === 'commands') {
+    if (state.aiTab === 'exercises') {
+      const allEx = STUDY.antigravityExercises || [];
+      const doneCnt = allEx.filter(x => state.exDone[x.id]).length;
+      const pct = allEx.length ? Math.round((doneCnt / allEx.length) * 100) : 0;
+      const filtered = state.exLevel === 'all' ? allEx : allEx.filter(x => String(x.level) === String(state.exLevel));
+
+      box.innerHTML = `
+        <div class="ex-toolbar">
+          <div class="mini-pill-bar">
+            ${[['all', '전체 9'], ['1', 'Lv.1 입문'], ['2', 'Lv.2 실전'], ['3', 'Lv.3 마스터']].map(([lv, lb]) =>
+              `<button class="mini-pill ${state.exLevel === lv ? 'active' : ''}" data-ex-lv="${lv}">${lb}</button>`).join('')}
+          </div>
+          <div class="ex-progress">
+            <span class="mono" style="font-size:12.5px;color:var(--accent-ai)">실습 진도 ${doneCnt}/${allEx.length}</span>
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+          </div>
+        </div>
+        <div class="ex-grid">
+          ${filtered.map(ex => {
+            const done = !!state.exDone[ex.id];
+            return `
+              <article class="ex-card ${done ? 'done' : ''}">
+                <div class="ex-top">
+                  <span class="pill pill-ai">${escapeHtml(ex.levelLabel)}</span>
+                  <span class="pill pill-subtle">${escapeHtml(ex.feature)}</span>
+                </div>
+                <h4 class="ex-title">${escapeHtml(ex.title)}</h4>
+                <p class="ex-goal">${escapeHtml(ex.goal)}</p>
+                <div class="ex-prompt">${escapeHtml(ex.prompt)}</div>
+                <div class="ex-expected">💡 완료 시: ${escapeHtml(ex.expected)}</div>
+                <div class="ex-actions">
+                  <button class="btn btn-sm btn-primary" data-copy-ex="${escapeHtml(ex.id)}">📋 프롬프트 복사</button>
+                  <button class="btn btn-sm ${done ? 'btn-ghost' : ''}" data-done-ex="${escapeHtml(ex.id)}">${done ? '✓ 완료됨' : '실습 완료 체크'}</button>
+                </div>
+              </article>`;
+          }).join('')}
+        </div>`;
+
+      box.querySelectorAll('[data-ex-lv]').forEach(b => {
+        b.addEventListener('click', () => { state.exLevel = b.dataset.exLv; renderAiTabs(); });
+      });
+      box.querySelectorAll('[data-copy-ex]').forEach(b => {
+        b.addEventListener('click', () => {
+          const ex = allEx.find(x => x.id === b.dataset.copyEx);
+          if (ex) copyText(ex.prompt, '실습 프롬프트 복사 완료! Antigravity에 바로 붙여넣어 해보세요.');
+        });
+      });
+      box.querySelectorAll('[data-done-ex]').forEach(b => {
+        b.addEventListener('click', () => {
+          const id = b.dataset.doneEx;
+          state.exDone[id] = !state.exDone[id];
+          saveJson(LS.exDone, state.exDone);
+          renderAiTabs();
+        });
+      });
+    } else if (state.aiTab === 'changelog') {
+      const releases = DATA.changelog || [];
+      if (!releases.length) {
+        box.innerHTML = '<div class="empty-state">Antigravity 공식 업데이트 내역을 아직 불러오지 못했습니다. 새로고침을 눌러보세요.</div>';
+      } else {
+        box.innerHTML = `<div class="cl-list">${releases.map((r, i) => `
+          <article class="cl-card">
+            <div class="cl-head">
+              <div><span class="cl-ver">${escapeHtml(r.version)}</span> ${i === 0 ? '<span class="pill pill-ai" style="margin-left:6px">LATEST</span>' : ''}</div>
+              <span class="cl-date">${escapeHtml(r.date)}</span>
+            </div>
+            <h4 class="cl-title">${escapeHtml(r.title)}</h4>
+            <p class="cl-summary">${escapeHtml(r.summary)}</p>
+            ${(r.highlights && r.highlights.length) ? `<ul class="cl-bullets">${r.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('')}</ul>` : ''}
+            <div class="cl-foot">
+              <button class="btn btn-sm btn-primary" data-copy-cl="${i}">📋 이 신기능 1분 실습 프롬프트 복사</button>
+              <a class="btn btn-sm btn-ghost" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none">공식 체인지로그 ↗</a>
+            </div>
+          </article>`).join('')}</div>`;
+        box.querySelectorAll('[data-copy-cl]').forEach(b => {
+          b.addEventListener('click', () => {
+            const r = releases[Number(b.dataset.copyCl)];
+            const pr = `Antigravity ${r.version}에 새로 나온 기능("${r.title}")을 초보자도 이해하기 쉽게 한국어로 설명해 주고, 내가 지금 당장 따라 해볼 수 있는 1분 실습 예제를 알려줘.`;
+            copyText(pr, `${r.version} 신기능 학습 프롬프트가 복사되었습니다!`);
+          });
+        });
+      }
+    } else if (state.aiTab === 'youtube') {
+      const vids = DATA.videos || [];
+      const filtered = state.ytTopic === 'all' ? vids : vids.filter(v => v.topic === state.ytTopic);
+      box.innerHTML = `
+        <div class="yt-toolbar">
+          <div class="mini-pill-bar">
+            ${[['all', `전체 (${vids.length})`], ['antigravity', '안티그래비티'], ['agent', 'AI 에이전트']].map(([tp, lb]) =>
+              `<button class="mini-pill ${state.ytTopic === tp ? 'active' : ''}" data-yt-tp="${tp}">${lb}</button>`).join('')}
+          </div>
+          <a class="link-more" href="https://www.youtube.com/results?search_query=%EA%B5%AC%EA%B8%80+%EC%95%88%ED%8B%B0%EA%B7%B8%EB%9E%98%EB%B9%84%ED%8B%B0+%EC%82%AC%EC%9A%A9%EB%B2%95" target="_blank" rel="noopener noreferrer">유튜브에서 더 보기 ↗</a>
+        </div>
+        ${filtered.length ? `<div class="yt-grid">${filtered.map(v => `
+          <a class="yt-card" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="yt-thumb-wrap">
+              <img class="yt-thumb" src="${escapeHtml(v.thumb)}" alt="${escapeHtml(v.title)}" loading="lazy">
+              <div class="yt-play">▶</div>
+              ${v.duration ? `<span class="yt-dur">${escapeHtml(v.duration)}</span>` : ''}
+            </div>
+            <div class="yt-body">
+              <span class="pill pill-ai" style="align-self:flex-start">${escapeHtml(v.topicLabel)}</span>
+              <div class="yt-title">${escapeHtml(v.title)}</div>
+              <div class="yt-meta"><span>${escapeHtml(v.channel)}</span><span>${escapeHtml(v.published)}</span></div>
+            </div>
+          </a>`).join('')}</div>` : '<div class="empty-state">수집된 유튜브 영상이 없습니다.</div>'}`;
+      box.querySelectorAll('[data-yt-tp]').forEach(b => {
+        b.addEventListener('click', () => { state.ytTopic = b.dataset.ytTp; renderAiTabs(); });
+      });
+    } else if (state.aiTab === 'commands') {
       box.innerHTML = `<div class="cmd-grid">${STUDY.aiMastery.slashCommands.map(c => `
         <article class="cmd-card">
           <div class="cmd-code">${escapeHtml(c.cmd)}</div>
@@ -543,32 +736,138 @@
           <p class="cmd-desc">${escapeHtml(c.desc)}</p>
           <div class="cmd-when">언제 쓰나: ${escapeHtml(c.when)}</div>
         </article>`).join('')}</div>`;
-    } else if (state.aiTab === 'prompts') {
-      box.innerHTML = `<div class="recipe-list">${STUDY.aiMastery.promptRecipes.map((r, i) => `
-        <article class="recipe-card">
-          <div class="recipe-head">
-            <h4>${escapeHtml(r.title)}</h4>
-            <button class="btn btn-sm" data-copy-recipe="${i}">📋 고수 프롬프트 복사</button>
-          </div>
-          <div class="recipe-compare">
-            <div class="recipe-box recipe-bad"><span class="recipe-tag">BEFORE · 막연한 지시</span>${escapeHtml(r.bad)}</div>
-            <div class="recipe-box recipe-good"><span class="recipe-tag">AFTER · 에이전트 최적화 지시</span>${escapeHtml(r.good)}</div>
-          </div>
-        </article>`).join('')}</div>`;
+    } else {
+      box.innerHTML = `
+        <div class="recipe-list">${STUDY.aiMastery.promptRecipes.map((r, i) => `
+          <article class="recipe-card">
+            <div class="recipe-head">
+              <h4>${escapeHtml(r.title)}</h4>
+              <button class="btn btn-sm" data-copy-recipe="${i}">📋 고수 프롬프트 복사</button>
+            </div>
+            <div class="recipe-compare">
+              <div class="recipe-box recipe-bad"><span class="recipe-tag">BEFORE · 막연한 지시</span>${escapeHtml(r.bad)}</div>
+              <div class="recipe-box recipe-good"><span class="recipe-tag">AFTER · 에이전트 최적화 지시</span>${escapeHtml(r.good)}</div>
+            </div>
+          </article>`).join('')}</div>
+        <h4 style="margin:22px 0 12px;font-size:16px">🧠 AI 에이전트 마스터 5대 원칙</h4>
+        <div class="secrets-grid">${STUDY.aiMastery.agentSecrets.map(s => `
+          <article class="secret-card">
+            <div class="secret-num">${escapeHtml(s.num)}</div>
+            <h4>${escapeHtml(s.title)}</h4>
+            <p>${escapeHtml(s.desc)}</p>
+          </article>`).join('')}</div>`;
       box.querySelectorAll('[data-copy-recipe]').forEach(b => {
         b.addEventListener('click', () => {
           const r = STUDY.aiMastery.promptRecipes[Number(b.dataset.copyRecipe)];
           copyText(r.good, '고수 프롬프트가 복사되었습니다!');
         });
       });
-    } else {
-      box.innerHTML = `<div class="secrets-grid">${STUDY.aiMastery.agentSecrets.map(s => `
-        <article class="secret-card">
-          <div class="secret-num">${escapeHtml(s.num)}</div>
-          <h4>${escapeHtml(s.title)}</h4>
-          <p>${escapeHtml(s.desc)}</p>
-        </article>`).join('')}</div>`;
     }
+  }
+
+  // ---------- Section 4: Editorial Reading Lounge (사설 모아보기) ----------
+  function renderEditorials() {
+    const all = DATA.editorials || [];
+    const mediaTabs = [
+      { id: 'all',   label: '전체' },
+      { id: 'econ',  label: '💹 경제지' },
+      { id: 'major', label: '🗞️ 종합지' },
+      { id: 'other', label: '🌐 IT·기타' },
+      { id: 'saved', label: '⭐ 북마크' }
+    ];
+    const topicTabs = [
+      { id: 'all',     label: '전체 주제' },
+      { id: 'econ',    label: '경제·금리' },
+      { id: 're',      label: '부동산' },
+      { id: 'ai',      label: 'AI·테크' },
+      { id: 'society', label: '정치·사회' }
+    ];
+
+    const mBar = document.getElementById('edMediaTabs');
+    mBar.innerHTML = mediaTabs.map(m => {
+      const cnt = m.id === 'all' ? all.length
+        : m.id === 'saved' ? all.filter(x => state.bookmarks[x.id]).length
+        : all.filter(x => x.mediaGroup === m.id).length;
+      return `<button class="cat-btn ${state.edMedia === m.id ? 'active' : ''}" data-edm="${m.id}">${m.label}<span class="cat-count">${cnt}</span></button>`;
+    }).join('');
+    mBar.querySelectorAll('[data-edm]').forEach(b => {
+      b.addEventListener('click', () => { state.edMedia = b.dataset.edm; renderEditorials(); });
+    });
+
+    const tBar = document.getElementById('edTopicTabs');
+    tBar.innerHTML = topicTabs.map(t => `<button class="mini-pill ${state.edTopic === t.id ? 'active' : ''}" data-edt="${t.id}">${t.label}</button>`).join('');
+    tBar.querySelectorAll('[data-edt]').forEach(b => {
+      b.addEventListener('click', () => { state.edTopic = b.dataset.edt; renderEditorials(); });
+    });
+
+    document.querySelectorAll('#edViewToggle .vbtn').forEach(b => {
+      b.classList.toggle('active', b.dataset.edView === state.edView);
+      b.onclick = () => { state.edView = b.dataset.edView; renderEditorials(); };
+    });
+
+    const filtered = all.filter(e => {
+      if (state.edMedia === 'saved' && !state.bookmarks[e.id]) return false;
+      if (state.edMedia !== 'all' && state.edMedia !== 'saved' && e.mediaGroup !== state.edMedia) return false;
+      if (state.edTopic !== 'all' && e.topic !== state.edTopic) return false;
+      return true;
+    });
+
+    const container = document.getElementById('editorialContainer');
+    container.className = state.edView === 'card' ? 'editorial-cards' : 'editorial-list';
+    if (!filtered.length) {
+      container.innerHTML = '<div class="empty-state">선택한 조건의 사설이 없습니다. 필터를 변경해 보세요.</div>';
+      return;
+    }
+
+    container.innerHTML = filtered.map(e => {
+      const bm = !!state.bookmarks[e.id];
+      const rd = !!state.reads[e.id];
+      const note = state.notes[e.id] || '';
+      return `
+        <article class="ed-row ${rd ? 'is-read' : ''}" data-eid="${escapeHtml(e.id)}">
+          <div class="ed-row-main">
+            <div class="ed-row-left">
+              <span class="ed-source-badge ed-mg-${escapeHtml(e.mediaGroup)}">${escapeHtml(e.source)}</span>
+              <span class="pill pill-subtle">${escapeHtml(e.topicLabel)}</span>
+              <a class="ed-title" href="${escapeHtml(e.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.headline)}</a>
+            </div>
+            <div class="ed-row-right">
+              <span class="news-time">${escapeHtml(relTime(e.ts))}</span>
+              <button class="action-btn ${bm ? 'on' : ''}" data-ed-act="bm">${bm ? '★' : '☆'}</button>
+              <button class="action-btn ${rd ? 'read-on' : ''}" data-ed-act="rd">${rd ? '✓ 읽음' : '읽음'}</button>
+              <button class="action-btn ${note ? 'on' : ''}" data-ed-act="note">📝${note ? ' 메모' : ''}</button>
+            </div>
+          </div>
+          <div class="note-box ${note ? '' : 'hidden'}">
+            <textarea placeholder="이 사설의 핵심 주장과 내 생각·반론을 한 줄로 남겨보세요…">${escapeHtml(note)}</textarea>
+          </div>
+        </article>`;
+    }).join('');
+
+    container.querySelectorAll('.ed-row').forEach(row => {
+      const id = row.dataset.eid;
+      row.querySelector('[data-ed-act="bm"]').addEventListener('click', () => {
+        state.bookmarks[id] = !state.bookmarks[id];
+        saveJson(LS.bookmarks, state.bookmarks);
+        updateSavedCounter();
+        renderEditorials();
+      });
+      row.querySelector('[data-ed-act="rd"]').addEventListener('click', () => {
+        state.reads[id] = !state.reads[id];
+        saveJson(LS.reads, state.reads);
+        updateSavedCounter();
+        renderEditorials();
+      });
+      const nBox = row.querySelector('.note-box');
+      row.querySelector('[data-ed-act="note"]').addEventListener('click', () => {
+        nBox.classList.toggle('hidden');
+        if (!nBox.classList.contains('hidden')) nBox.querySelector('textarea').focus();
+      });
+      nBox.querySelector('textarea').addEventListener('input', ev => {
+        state.notes[id] = ev.target.value;
+        saveJson(LS.notes, state.notes);
+      });
+    });
   }
 
   // ---------- Spotlights ----------
@@ -771,9 +1070,11 @@
     renderMacroConcepts();
     renderZones();
     renderChecklist();
+    renderAuctions();
     renderDailyMission();
     renderAiTabs();
     renderSpotlights();
+    renderEditorials();
     renderNewsroom();
   }
 

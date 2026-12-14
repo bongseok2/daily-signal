@@ -33,6 +33,7 @@
         <a href="#sec-macro" class="nav-link">매크로·상관관계</a>
         <a href="#sec-realestate" class="nav-link">금천·관악 부동산</a>
         <a href="#sec-ai" class="nav-link">AI 마스터리</a>
+        <a href="#sec-editorial" class="nav-link">사설</a>
         <a href="#sec-newsroom" class="nav-link">뉴스룸</a>
       </nav>
 
@@ -169,6 +170,22 @@
         </div>
       </div>
 
+      <!-- Auction Radar (금천·관악 경매) -->
+      <div class="panel auction-panel">
+        <div class="auction-head">
+          <div>
+            <span class="pill pill-re">AUCTION RADAR · 법원경매</span>
+            <h3 class="panel-title">⚖️ 금천구 · 관악구 경매 물건 &amp; 권리분석 레이더</h3>
+            <p class="panel-sub">관련 지역 경매 이슈·추천 물건 브리핑과 관할 법원(남부지법·중앙지법) 원클릭 조회를 한곳에 모았어요.</p>
+          </div>
+          <div id="auctionDistrictTabs" class="mini-pill-bar"></div>
+        </div>
+        <div class="auction-layout">
+          <div id="auctionFeed" class="auction-feed"></div>
+          <div id="auctionGuideBox" class="auction-guide"></div>
+        </div>
+      </div>
+
       <!-- Local Real Estate Live News Spotlight -->
       <div class="spotlight-block">
         <div class="spotlight-head">
@@ -195,9 +212,11 @@
       <!-- AI Mastery Tabs -->
       <div class="panel ai-panel">
         <div class="tab-bar" id="aiTabs">
-          <button class="tab-btn active" data-ai-tab="commands">⚡ 슬래시 커맨드</button>
-          <button class="tab-btn" data-ai-tab="prompts">✍️ 고수 프롬프트 (Before / After)</button>
-          <button class="tab-btn" data-ai-tab="secrets">🧠 에이전트 5대 원칙</button>
+          <button class="tab-btn active" data-ai-tab="exercises">🏋️ 연습 과제</button>
+          <button class="tab-btn" data-ai-tab="changelog">🆕 Antigravity 신기능</button>
+          <button class="tab-btn" data-ai-tab="youtube">📺 한국 유튜브</button>
+          <button class="tab-btn" data-ai-tab="commands">⚡ 슬래시 커맨드</button>
+          <button class="tab-btn" data-ai-tab="prompts">✍️ 프롬프트 &amp; 5대 원칙</button>
         </div>
         <div id="aiTabContent" class="ai-tab-content"></div>
       </div>
@@ -212,11 +231,35 @@
       </div>
     </section>
 
-    <!-- SECTION 4: Magazine Newsroom -->
+    <!-- SECTION 4: Today's Editorial Lounge (사설 모아보기) -->
+    <section id="sec-editorial" class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker accent-ed">04 · EDITORIAL READING LOUNGE</div>
+          <h2 class="section-title">오늘의 사설 라운지</h2>
+        </div>
+        <p class="section-desc">주요 경제지·종합지 최신 사설을 한 화면에서 빠르게 훑고, 내 관점 메모와 북마크로 비교해 보세요.</p>
+      </div>
+
+      <div class="editorial-toolbar">
+        <div id="edMediaTabs" class="cat-tabs"></div>
+        <div class="editorial-right-tools">
+          <div id="edTopicTabs" class="mini-pill-bar"></div>
+          <div class="view-toggle" id="edViewToggle">
+            <button class="vbtn active" data-ed-view="list" title="한눈에 리스트 보기">📄 리스트</button>
+            <button class="vbtn" data-ed-view="card" title="매거진 카드 보기">🗂️ 카드</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="editorialContainer" class="editorial-list"></div>
+    </section>
+
+    <!-- SECTION 5: Magazine Newsroom -->
     <section id="sec-newsroom" class="section">
       <div class="section-head">
         <div>
-          <div class="section-kicker">04 · INTEGRATED MAGAZINE NEWSROOM</div>
+          <div class="section-kicker">05 · INTEGRATED MAGAZINE NEWSROOM</div>
           <h2 class="section-title">통합 브리핑 뉴스룸</h2>
         </div>
         <p class="section-desc">키워드 검색, 트렌딩 태그 필터, 북마크, 읽음 체크, 기사별 개인 공부 메모까지 자동 저장됩니다.</p>
@@ -252,7 +295,8 @@
     <a href="#sec-macro" class="mnav-item" data-sec="sec-macro"><span class="mnav-ic">💹</span><span>매크로</span></a>
     <a href="#sec-realestate" class="mnav-item" data-sec="sec-realestate"><span class="mnav-ic">🏢</span><span>부동산</span></a>
     <a href="#sec-ai" class="mnav-item" data-sec="sec-ai"><span class="mnav-ic">🤖</span><span>AI비법</span></a>
-    <a href="#sec-newsroom" class="mnav-item" data-sec="sec-newsroom"><span class="mnav-ic">📰</span><span>뉴스룸</span></a>
+    <a href="#sec-editorial" class="mnav-item" data-sec="sec-editorial"><span class="mnav-ic">✒️</span><span>사설</span></a>
+    <a href="#sec-newsroom" class="mnav-item" data-sec="sec-newsroom"><span class="mnav-ic">📰</span><span>뉴스</span></a>
   </nav>
 
   <!-- Slide-over Drawer for Indicator Deep Dive -->

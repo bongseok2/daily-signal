@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="DAILY SIGNAL">
+  <title>DAILY SIGNAL — 나만의 AI · 부동산 · 거시경제 모닝 매거진</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Sticky Editorial Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <div class="brand-title">DAILY SIGNAL</div>
+          <div class="brand-sub" id="dateMeta">로딩 중…</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="섹션 이동">
+        <a href="#sec-briefing" class="nav-link active">브리핑</a>
+        <a href="#sec-macro" class="nav-link">매크로·상관관계</a>
+        <a href="#sec-realestate" class="nav-link">금천·관악 부동산</a>
+        <a href="#sec-ai" class="nav-link">AI 마스터리</a>
+        <a href="#sec-newsroom" class="nav-link">뉴스룸</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <button id="btnRefresh" class="btn btn-primary" title="최신 지표와 뉴스를 다시 불러옵니다">
+          <span class="spin-icon">↻</span> <span class="btn-label-refresh">새로고침</span>
+        </button>
+        <button id="btnAiModal" class="btn btn-ghost" title="선택 사항: 내 Gemini API 키로 AI 요약 생성">
+          ✨ <span class="btn-label-ai">AI 요약</span>
+        </button>
+        <button id="btnTheme" class="btn btn-icon" title="다크 / 라이트 테마 전환" aria-label="테마 전환">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO: Today's Morning Briefing -->
+    <section id="sec-briefing" class="hero-card">
+      <div class="hero-top">
+        <div class="hero-kicker">
+          <span class="pill pill-mono">MORNING INTELLIGENCE</span>
+          <span id="regimeBadge" class="pill pill-regime">분석 중…</span>
+          <span id="serverModeBadge" class="pill pill-subtle">로컬 모드</span>
+        </div>
+        <div class="hero-updated" id="updatedMeta">최근 수집: —</div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">오늘의 경제 흐름, 금천·관악 부동산,<br>그리고 AI 에이전트 실전 인사이트</h1>
+          <ul class="takeaway-list" id="takeawayList"></ul>
+          <div id="aiSummaryBox" class="ai-summary-box hidden"></div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-tile">
+            <div class="stat-label">장단기 금리차 (10Y-3M)</div>
+            <div class="stat-val mono" id="statSpread">—</div>
+            <div class="stat-sub" id="statSpreadHint">경기 사이클 신호</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">수집된 최신 기사</div>
+            <div class="stat-val mono" id="statArticles">—</div>
+            <div class="stat-sub">AI · 부동산 · 매크로</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">내 북마크 / 읽음</div>
+            <div class="stat-val mono" id="statSaved">0 / 0</div>
+            <div class="stat-sub">기기 자동 저장</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Macro Indicators + Interactive Correlation Domino Lab -->
+    <section id="sec-macro" class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker accent-macro">01 · MACRO ECONOMY &amp; CORRELATION LAB</div>
+          <h2 class="section-title">핵심 거시지표 &amp; 상관관계 시뮬레이터</h2>
+        </div>
+        <p class="section-desc">카드를 탭하면 해당 지표의 의미와 한국 부동산·증시 연결고리를 바로 볼 수 있어요.</p>
+      </div>
+
+      <!-- 10 Live KPI Cards -->
+      <div id="indicatorGrid" class="indicator-grid"></div>
+
+      <!-- Interactive Correlation Domino Simulator -->
+      <div class="panel correlation-panel">
+        <div class="panel-head">
+          <div>
+            <span class="pill pill-macro">INTERACTIVE SIMULATOR</span>
+            <h3 class="panel-title">경제 지표 도미노 상관관계 시뮬레이터</h3>
+            <p class="panel-sub">아래 시나리오를 누르면 물가 → 연준 → 미 10년물 → 환율 → 증시·주담대 → 서울/금천·관악 부동산까지 연쇄 흐름이 시각적으로 펼쳐집니다.</p>
+          </div>
+        </div>
+
+        <div id="scenarioButtons" class="scenario-buttons"></div>
+
+        <div class="correlation-layout">
+          <div class="graph-wrap">
+            <div class="mobile-scroll-hint mono">← 좌우로 밀어 전체 흐름 보기 →</div>
+            <div class="svg-scroll">
+              <svg id="correlationSvg" viewBox="0 0 920 430" class="corr-svg" role="img" aria-label="경제 지표 상관관계 그래프"></svg>
+            </div>
+            <div class="graph-legend">
+              <span><i class="dot dot-up"></i>상승 압력 (▲)</span>
+              <span><i class="dot dot-down"></i>하락 압력 (▼)</span>
+              <span><i class="dot dot-warn"></i>경계·변동 (◆)</span>
+              <span class="mono">점선 흐름 = 인과 방향</span>
+            </div>
+          </div>
+
+          <div class="scenario-detail" id="scenarioDetail"></div>
+        </div>
+      </div>
+
+      <!-- 4 Macro Study Concept Cards -->
+      <div class="concept-grid" id="macroConceptGrid"></div>
+    </section>
+
+    <!-- SECTION 2: 금천구·관악구 Real Estate Radar -->
+    <section id="sec-realestate" class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker accent-re">02 · GEUMCHEON &amp; GWANAK REAL ESTATE RADAR</div>
+          <h2 class="section-title">금천구 · 관악구 부동산 집중 레이더 &amp; 임장 스터디</h2>
+        </div>
+        <p class="section-desc">신안산선·G밸리·신림선·2호선 등 구조적 호재와 현장에서 꼭 확인할 체크포인트를 정리했어요.</p>
+      </div>
+
+      <div class="re-layout">
+        <!-- Zone Explorer -->
+        <div class="panel zone-panel">
+          <div id="zoneTabs" class="tab-bar"></div>
+          <div id="zoneContent" class="zone-content"></div>
+        </div>
+
+        <!-- Interactive Checklist -->
+        <div class="panel checklist-panel">
+          <div class="checklist-head">
+            <div>
+              <span class="pill pill-re">STUDY CHECKLIST</span>
+              <h3 class="panel-title">금천·관악 분석 &amp; 임장 체크리스트</h3>
+            </div>
+            <div class="check-progress-text mono" id="checkProgressText">0 / 8</div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="checkProgressFill" style="width:0%"></div>
+          </div>
+          <ul id="reChecklist" class="checklist-list"></ul>
+        </div>
+      </div>
+
+      <!-- Local Real Estate Live News Spotlight -->
+      <div class="spotlight-block">
+        <div class="spotlight-head">
+          <h3>🔥 실시간 금천·관악 &amp; 서울 부동산 헤드라인</h3>
+          <a href="#sec-newsroom" class="link-more" data-jump-cat="local_re">뉴스룸에서 전체 보기 →</a>
+        </div>
+        <div id="reSpotlight" class="spotlight-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: AI & Antigravity Mastery Studio -->
+    <section id="sec-ai" class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker accent-ai">03 · AI &amp; ANTIGRAVITY AGENT MASTERY</div>
+          <h2 class="section-title">안티그래비티 &amp; AI 에이전트 실전 비법 스튜디오</h2>
+        </div>
+        <p class="section-desc">지금 쓰고 있는 Antigravity를 200% 끌어올리는 슬래시 커맨드, 고수 프롬프트, 매일 5분 실습 미션.</p>
+      </div>
+
+      <!-- Daily Rotating Mission Banner -->
+      <div class="mission-banner" id="dailyMissionBanner"></div>
+
+      <!-- AI Mastery Tabs -->
+      <div class="panel ai-panel">
+        <div class="tab-bar" id="aiTabs">
+          <button class="tab-btn active" data-ai-tab="commands">⚡ 슬래시 커맨드</button>
+          <button class="tab-btn" data-ai-tab="prompts">✍️ 고수 프롬프트 (Before / After)</button>
+          <button class="tab-btn" data-ai-tab="secrets">🧠 에이전트 5대 원칙</button>
+        </div>
+        <div id="aiTabContent" class="ai-tab-content"></div>
+      </div>
+
+      <!-- AI Live News Spotlight -->
+      <div class="spotlight-block">
+        <div class="spotlight-head">
+          <h3>🤖 실시간 AI · 에이전트 트렌드 헤드라인</h3>
+          <a href="#sec-newsroom" class="link-more" data-jump-cat="ai">뉴스룸에서 전체 보기 →</a>
+        </div>
+        <div id="aiSpotlight" class="spotlight-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Magazine Newsroom -->
+    <section id="sec-newsroom" class="section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">04 · INTEGRATED MAGAZINE NEWSROOM</div>
+          <h2 class="section-title">통합 브리핑 뉴스룸</h2>
+        </div>
+        <p class="section-desc">키워드 검색, 트렌딩 태그 필터, 북마크, 읽음 체크, 기사별 개인 공부 메모까지 자동 저장됩니다.</p>
+      </div>
+
+      <div class="newsroom-controls">
+        <div id="categoryTabs" class="cat-tabs"></div>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="키워드 검색 (예: 신안산선, 관악구, 연준, 에이전트)…" aria-label="기사 검색">
+          <button id="btnClearSearch" class="btn-clear hidden" aria-label="검색 초기화">✕</button>
+        </div>
+      </div>
+
+      <div class="trending-row">
+        <span class="trending-label mono">TRENDING TAGS</span>
+        <div id="trendingTags" class="tag-cloud"></div>
+      </div>
+
+      <div id="newsGrid" class="news-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>DAILY SIGNAL</strong> · 클라우드 자동화 모닝 인텔리전스 매거진</div>
+      <div class="mono">매일 07:30 · 18:00 KST 자동 업데이트 (GitHub Actions)</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="모바일 빠른 이동">
+    <a href="#sec-briefing" class="mnav-item active" data-sec="sec-briefing"><span class="mnav-ic">☀️</span><span>브리핑</span></a>
+    <a href="#sec-macro" class="mnav-item" data-sec="sec-macro"><span class="mnav-ic">💹</span><span>매크로</span></a>
+    <a href="#sec-realestate" class="mnav-item" data-sec="sec-realestate"><span class="mnav-ic">🏢</span><span>부동산</span></a>
+    <a href="#sec-ai" class="mnav-item" data-sec="sec-ai"><span class="mnav-ic">🤖</span><span>AI비법</span></a>
+    <a href="#sec-newsroom" class="mnav-item" data-sec="sec-newsroom"><span class="mnav-ic">📰</span><span>뉴스룸</span></a>
+  </nav>
+
+  <!-- Slide-over Drawer for Indicator Deep Dive -->
+  <div id="drawerOverlay" class="drawer-overlay hidden"></div>
+  <aside id="indicatorDrawer" class="drawer hidden" aria-label="지표 상세 설명">
+    <div class="drawer-head">
+      <span class="pill pill-macro" id="drawerSymbol">—</span>
+      <button id="btnCloseDrawer" class="btn btn-icon" aria-label="닫기">✕</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+
+  <!-- Optional Gemini AI Summary Modal -->
+  <div id="aiModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="AI 요약 설정">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>✨ 선택 사항: Gemini AI 원클릭 브리핑</h3>
+        <button id="btnCloseAiModal" class="btn btn-icon" aria-label="닫기">✕</button>
+      </div>
+      <p class="modal-desc">
+        기본 자동 요약은 API 키 없이도 100% 작동합니다. 본인 소유의 <strong>Gemini API Key</strong>를 입력하면(현재 기기 브라우저 <code>localStorage</code>에만 저장), 오늘 수집된 최신 헤드라인과 지표를 AI가 한 편의 경영진 메모로 심층 요약해 줍니다.
+      </p>
+      <label class="field-label" for="geminiKeyInput">Gemini API Key (선택)</label>
+      <input id="geminiKeyInput" type="password" class="text-input mono" placeholder="AIza...">
+      <div class="modal-actions">
+        <button id="btnSaveRunGemini" class="btn btn-primary">저장하고 오늘 브리핑 AI 요약 생성</button>
+        <button id="btnClearGemini" class="btn btn-ghost">키 삭제</button>
+      </div>
+      <div id="geminiStatus" class="modal-status"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./study-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

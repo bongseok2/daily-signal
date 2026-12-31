@@ -1,14 +1,14 @@
 window.__BRIEFING_DATA__ = {
-  "updatedAt": "2026-12-31 11:51:19 KST",
-  "updatedDateKo": "2026년 12월 31일 (목)",
-  "spread10y3m": 0.753,
+  "updatedAt": "2027-01-01 01:52:46 KST",
+  "updatedDateKo": "2027년 1월 1일 (금)",
+  "spread10y3m": 0.889,
   "briefingSummary": {
     "regimeLabel": "금리·환율 경계 구간",
     "regimeTone": "caution",
     "takeaways": [
-      "미 10년물 국채금리 5.056%(-0.16%, 하락). 장단기 금리차(+0.753%p) 정상화 구간 — 국내 주담대 금리와 성장주 밸류에이션의 핵심 기준입니다.",
-      "원/달러 환율 1330.68원으로 원화 약세(상승) 흐름. 공포지수 VIX는 16.82pt(8.17%)로 단기 외국인 수급과 변동성을 함께 점검하세요.",
-      "코스피 5177.8pt(-1.16%), S&P 500 7331.44pt(-0.84%). 금리·환율 방향과 부동산 매수심리(금천·관악 포함)의 시차 연결고리를 주목하세요."
+      "미 10년물 국채금리 5.187%(2.59%, 상승). 장단기 금리차(+0.889%p) 정상화 구간 — 국내 주담대 금리와 성장주 밸류에이션의 핵심 기준입니다.",
+      "원/달러 환율 1329.26원으로 원화 강세(하락) 흐름. 공포지수 VIX는 18.89pt(12.31%)로 단기 외국인 수급과 변동성을 함께 점검하세요.",
+      "코스피 5177.8pt(-1.16%), S&P 500 7239.38pt(-1.26%). 금리·환율 방향과 부동산 매수심리(금천·관악 포함)의 시차 연결고리를 주목하세요."
     ]
   },
   "indicators": [
@@ -19,11 +19,11 @@ window.__BRIEFING_DATA__ = {
       "unit": "원",
       "group": "fx",
       "decimals": 2,
-      "price": 1330.68,
+      "price": 1329.26,
       "prevClose": 1330.55,
-      "change1d": 0.13,
-      "changePct1d": 0.01,
-      "changePct1m": -0.06,
+      "change1d": -1.29,
+      "changePct1d": -0.1,
+      "changePct1m": -0.17,
       "sparkline": [
         1323.98,
         1327.48,
@@ -46,7 +46,7 @@ window.__BRIEFING_DATA__ = {
         1333.25,
         1337.14,
         1330.55,
-        1330.68
+        1329.26
       ]
     },
     {
@@ -56,13 +56,12 @@ window.__BRIEFING_DATA__ = {
       "unit": "%",
       "group": "rate",
       "decimals": 3,
-      "price": 5.056,
-      "prevClose": 5.064,
-      "change1d": -0.008,
-      "changePct1d": -0.16,
-      "changePct1m": 2.7,
+      "price": 5.187,
+      "prevClose": 5.056,
+      "change1d": 0.131,
+      "changePct1d": 2.59,
+      "changePct1m": 5.36,
       "sparkline": [
-        4.923,
         5.054,
         5.076,
         5.076,
@@ -83,7 +82,8 @@ window.__BRIEFING_DATA__ = {
         5.028,
         5.036,
         5.064,
-        5.056
+        5.056,
+        5.187
       ]
     },
     {
@@ -93,13 +93,12 @@ window.__BRIEFING_DATA__ = {
       "unit": "%",
       "group": "rate",
       "decimals": 3,
-      "price": 4.303,
-      "prevClose": 4.325,
-      "change1d": -0.022,
-      "changePct1d": -0.51,
-      "changePct1m": 3.76,
+      "price": 4.298,
+      "prevClose": 4.303,
+      "change1d": -0.005,
+      "changePct1d": -0.12,
+      "changePct1m": 3.64,
       "sparkline": [
-        4.147,
         4.207,
         4.215,
         4.213,
@@ -120,7 +119,8 @@ window.__BRIEFING_DATA__ = {
         4.33,
         4.31,
         4.325,
-        4.303
+        4.303,
+        4.298
       ]
     },
     {
@@ -130,11 +130,11 @@ window.__BRIEFING_DATA__ = {
       "unit": "pt",
       "group": "fx",
       "decimals": 2,
-      "price": 107.02,
+      "price": 107.37,
       "prevClose": 107.0,
-      "change1d": 0.02,
-      "changePct1d": 0.02,
-      "changePct1m": 2.52,
+      "change1d": 0.37,
+      "changePct1d": 0.34,
+      "changePct1m": 2.85,
       "sparkline": [
         104.72,
         104.84,
@@ -157,7 +157,7 @@ window.__BRIEFING_DATA__ = {
         106.4,
         106.81,
         107.0,
-        107.02
+        107.37
       ]
     },
     {
@@ -167,13 +167,12 @@ window.__BRIEFING_DATA__ = {
       "unit": "pt",
       "group": "risk",
       "decimals": 2,
-      "price": 16.82,
-      "prevClose": 15.55,
-      "change1d": 1.27,
-      "changePct1d": 8.17,
-      "changePct1m": -23.41,
+      "price": 18.89,
+      "prevClose": 16.82,
+      "change1d": 2.07,
+      "changePct1d": 12.31,
+      "changePct1m": -13.98,
       "sparkline": [
-        21.96,
         19.26,
         18.38,
         18.46,
@@ -194,7 +193,8 @@ window.__BRIEFING_DATA__ = {
         14.82,
         15.43,
         15.55,
-        16.82
+        16.82,
+        18.89
       ]
     },
     {
@@ -241,13 +241,12 @@ window.__BRIEFING_DATA__ = {
       "unit": "pt",
       "group": "equity",
       "decimals": 2,
-      "price": 7331.44,
-      "prevClose": 7393.4,
-      "change1d": -61.96,
-      "changePct1d": -0.84,
-      "changePct1m": -0.18,
+      "price": 7239.38,
+      "prevClose": 7331.44,
+      "change1d": -92.06,
+      "changePct1d": -1.26,
+      "changePct1m": -1.43,
       "sparkline": [
-        7344.73,
         7404.2,
         7401.26,
         7405.98,
@@ -268,7 +267,8 @@ window.__BRIEFING_DATA__ = {
         7430.93,
         7418.97,
         7393.4,
-        7331.44
+        7331.44,
+        7239.38
       ]
     },
     {
@@ -278,13 +278,12 @@ window.__BRIEFING_DATA__ = {
       "unit": "pt",
       "group": "equity",
       "decimals": 2,
-      "price": 24729.82,
-      "prevClose": 24936.33,
-      "change1d": -206.51,
-      "changePct1d": -0.83,
-      "changePct1m": 1.02,
+      "price": 24357.31,
+      "prevClose": 24729.82,
+      "change1d": -372.51,
+      "changePct1d": -1.51,
+      "changePct1m": -0.5,
       "sparkline": [
-        24479.21,
         24800.05,
         24689.01,
         24773.02,
@@ -305,7 +304,8 @@ window.__BRIEFING_DATA__ = {
         25187.15,
         25090.63,
         24936.33,
-        24729.82
+        24729.82,
+        24357.31
       ]
     },
     {
@@ -315,11 +315,11 @@ window.__BRIEFING_DATA__ = {
       "unit": "$",
       "group": "commodity",
       "decimals": 1,
-      "price": 3541.7,
+      "price": 3581.8,
       "prevClose": 3533.6,
-      "change1d": 8.1,
-      "changePct1d": 0.23,
-      "changePct1m": -3.39,
+      "change1d": 48.2,
+      "changePct1d": 1.36,
+      "changePct1m": -2.29,
       "sparkline": [
         3627.7,
         3679.5,
@@ -342,7 +342,7 @@ window.__BRIEFING_DATA__ = {
         3603.1,
         3564.2,
         3533.6,
-        3541.7
+        3581.8
       ]
     },
     {
@@ -352,11 +352,11 @@ window.__BRIEFING_DATA__ = {
       "unit": "$",
       "group": "commodity",
       "decimals": 2,
-      "price": 78.49,
+      "price": 81.16,
       "prevClose": 76.36,
-      "change1d": 2.13,
-      "changePct1d": 2.79,
-      "changePct1m": -4.75,
+      "change1d": 4.8,
+      "changePct1d": 6.29,
+      "changePct1m": -1.5,
       "sparkline": [
         86.41,
         86.99,
@@ -379,33 +379,33 @@ window.__BRIEFING_DATA__ = {
         79.89,
         78.93,
         76.36,
-        78.49
+        81.16
       ]
     }
   ],
   "trendingTags": [
     {
       "tag": "금리·주담대",
-      "count": 23
+      "count": 29
     },
     {
       "tag": "AI에이전트",
-      "count": 22
-    },
-    {
-      "tag": "물가·유가",
-      "count": 13
+      "count": 19
     },
     {
       "tag": "전세·매매",
-      "count": 11
+      "count": 12
     },
     {
-      "tag": "재개발·정비",
+      "tag": "물가·유가",
+      "count": 12
+    },
+    {
+      "tag": "연준·미국",
       "count": 9
     },
     {
-      "tag": "금천구",
+      "tag": "관악구",
       "count": 8
     },
     {
@@ -413,59 +413,274 @@ window.__BRIEFING_DATA__ = {
       "count": 7
     },
     {
-      "tag": "연준·미국",
+      "tag": "금천구",
       "count": 7
     },
     {
-      "tag": "관악구",
-      "count": 6
+      "tag": "재개발·정비",
+      "count": 7
     },
     {
-      "tag": "환율·달러",
-      "count": 4
-    },
-    {
-      "tag": "코스피·증시",
-      "count": 4
+      "tag": "자동화",
+      "count": 3
     },
     {
       "tag": "신림선",
       "count": 3
     },
     {
-      "tag": "자동화",
-      "count": 2
+      "tag": "코스피·증시",
+      "count": 3
     },
     {
       "tag": "프롬프트",
+      "count": 1
+    },
+    {
+      "tag": "환율·달러",
       "count": 1
     }
   ],
   "articles": [
     {
-      "id": "a_23e367dc",
+      "id": "a_ff342c46",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "美 10년물 금리 5.1% 돌파…26년 만에 최고 연말 금리 눈앞",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSU9vWGlNX3dibGZDd0FhZHJaNkxLZ05RWHhMN3RPaWJ2UWVxSVRLYk9FWFZYdUxia1JDOEtGbWdHS1M1MTZjUHpCZmhyeXVtaVhfQ05CeVBUdw?oc=5",
+      "pubDate": "2027-01-01 00:41",
+      "ts": 1798731706,
+      "tags": [
+        "금리·주담대"
+      ]
+    },
+    {
+      "id": "a_9682aa35",
       "category": "ai",
       "catLabel": "AI·에이전트",
-      "headline": "삼성전자, 사내 AI 에이전트 '스피카' 도입…반복 업무 AI에 맡긴다",
-      "source": "솔루션뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNWtVclZfWjR0NVVkT0FOTHJBU0JuVU9sN242ZFE4S21zYjVCdVdVMWw0Um12cm5PMTJYSHk3RkdybmUtVnNXRzB0bU1WcmptVWRpYkY4elk0cmp1SDBuZTIwMzJoeE9zRmpF?oc=5",
-      "pubDate": "2026-12-31 11:36",
-      "ts": 1798684568,
+      "headline": "내 일상 파고드는 AI 에이전트…개인정보 어디까지 들여다보나",
+      "source": "더팩트",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SMEVSdGhnZU96b3F0ZkNiRm96eF9iSkMtcFdzQ0xkVERhU2FDYm9jNkp6blVLcFJSWkl2UUhDSklxQ3hHU3lQMURiSkdFbEh0VURjRzFPT1FTUdIBVEFVX3lxTFA1S3R4VkxURE1XamROQ2tReWRZT3h2R0R3ckxDTFlOdFRNZTY3WHFKcVRwZW9ORTdSam1aeHBrSkgxNVFPSEtsZjNUcFNkSVQtXzdKOA?oc=5",
+      "pubDate": "2027-01-01 00:00",
+      "ts": 1798729203,
       "tags": [
         "AI에이전트"
       ]
     },
     {
-      "id": "a_43f9d0cc",
+      "id": "a_47ff2ec0",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마감 눈앞",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dFR1Q0pmZzhpNkVkckdGOFdicE91Q1ZKaXBlMUlvZDRSZDMyVTBzRkxieVV6RzJoV05BZHVVdjFIbTlUVjJRNUI4YUNuZmFBWEJKeTBSUC1NTjBuV0p5SXZaTkVEa1U?oc=5",
+      "pubDate": "2026-12-31 23:07",
+      "ts": 1798726020,
+      "tags": [
+        "금리·주담대",
+        "연준·미국"
+      ]
+    },
+    {
+      "id": "a_22d1ac9c",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VXJ4OEl5OHpxZ0VSdk43TndyVTlXQWUwcnhSRzlXNHVXU2loMWVTeFJGMDhwVE83OFhxVTJldVNiMXJOZHlGd3VpQlN1RVdYWmdwQ0J2UkVpX29t?oc=5",
+      "pubDate": "2026-12-31 21:48",
+      "ts": 1798721280,
+      "tags": [
+        "금리·주담대"
+      ]
+    },
+    {
+      "id": "a_579db276",
       "category": "ai",
       "catLabel": "AI·에이전트",
-      "headline": "네이버, AI 에이전트 ‘버드’로 스마트플레이스 사업주 지원…쿠폰 발급부터 매출 분석까지",
-      "source": "나눔경제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16M2paYk00bDRPSEZ0TUdIeThsMzEzXzlyOEJMTFhiWmlmS3ZTTjkzNmR2ZXdILVJmOVlFTTFtYU83dDdfVFg5clNibV9zNWV5MDNPTHl2RkQ5WjZlVGh6S0NCNXpwY190V0h2LQ?oc=5",
-      "pubDate": "2026-12-31 11:21",
-      "ts": 1798683693,
+      "headline": "AI 에이전트가 해킹 통로로…기억·판단까지 지키는 시대",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yMGlOQUhVOTRWcjRod1h3R0lkSmFnZzlBNzl0R3U3dzFkbm1Bd0sySUdzUU11VDFPeVZWYmFweGZQYzdMbHdoMVI4a0NnREdEOHfSAVNBVV95cUxNdEt6d2lLcUEtWnZtdUpyd3NzbnZ0RnZFekJyT1RnTDRoTmpEMHI0T3paUWhrU3lDVDFpa0JnSnlIVmk5QlNuckEzSGV4TG5ieTMxdw?oc=5",
+      "pubDate": "2026-12-31 19:07",
+      "ts": 1798711676,
       "tags": [
         "AI에이전트"
+      ]
+    },
+    {
+      "id": "a_a7cdfe0b",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "코스피, 금리·유가·AI 속도 조절론 부담 속 보합권 등락(종합)",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdUJKSkRPNmVEWXBxQWdNV0piLXFPSjNUUEVvaExqRFZqSzdlSC1QNzgxdEpMcTJQSUdmeEtvbVo1YkV1LVZTZFRaQmExVmQ4N1E?oc=5",
+      "pubDate": "2026-12-31 18:47",
+      "ts": 1798710442,
+      "tags": [
+        "금리·주담대",
+        "코스피·증시",
+        "물가·유가"
+      ]
+    },
+    {
+      "id": "a_8605c866",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "정부 'AI 에이전트 장터' 열렸다…스타트업은 올리고, 직장인은 써 보는 법",
+      "source": "위런치",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82NHhPamt6VFAzSExmdzlWNU9RWEMwN044ZHVjSmdHWlB4VThDMS14a2RpeWplRF9HUGF1VG10RDNrM0hvVFNUYlgzRlRxQy1UT2JzdFVlNjFQSzZkOWZ2RFhRcUE?oc=5",
+      "pubDate": "2026-12-31 18:10",
+      "ts": 1798708212,
+      "tags": [
+        "AI에이전트"
+      ]
+    },
+    {
+      "id": "a_74b4e903",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "원자력연, 연구부터 행정까지 돕는 ‘AI 동료’ 도입",
+      "source": "한국전력신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhUmlKdG81NzJ4eEV5NldjTjJUVkVncXV2Q2prNm1uZ0pBa1pNZjc2T1lOWFJhbllZY2lKNnZfMHo0MzJvY0hyTExWM1lkM1VBT2VjQ204dmRTTWRnTTVRZ0d6dy1IWlJKUVE?oc=5",
+      "pubDate": "2026-12-31 17:58",
+      "ts": 1798707539,
+      "tags": [
+        "AI·에이전트"
+      ]
+    },
+    {
+      "id": "a_e3fe2b35",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "근원물가 상승률 3%대 회귀…“경계심 갖고 점검할 것”",
+      "source": "에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zOVhlZng0VzdjdUFXUVVCOEZCbFE4TkxsVHhJSV9PeEFQQk91NWlERjNyU2V0QktjUzNNdWRkekJYcGtZN1JydGt6SklaRlI5Nmt6Ti0wbV9VaWM?oc=5",
+      "pubDate": "2026-12-31 17:47",
+      "ts": 1798706859,
+      "tags": [
+        "물가·유가"
+      ]
+    },
+    {
+      "id": "a_f96174d6",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "‘AI 에이전트’ 대세 입증…올해 깃허브 톱10 싹쓸이",
+      "source": "IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdHlmWVdad3diUk5tQ09JRkxZY2daVF9NdUFmTnZQeTNfY0p4N0NpYkk0ckJjdGFhYWlKZnE5QnpBM3BCRzltMG92NmhZVlNiNWVzaUNKY3VaZTFqVUJzMWtLalYxTWtrbnpDZW5zS27SAXRBVV95cUxNMmZWVVgxbnRPNE1yVlZmczB0TTI2UlJ6clR0TVRPQzVlS05nVmFqempHQlhjWkp3Q0JpeE1FYlFxR01QQzRVZnBhbFJHazF6dXVMZlhkZ2diMk1URktoSWNpS0IxN0dQMWVjOHNQNU8xakpfcw?oc=5",
+      "pubDate": "2026-12-31 16:13",
+      "ts": 1798701206,
+      "tags": [
+        "AI에이전트"
+      ]
+    },
+    {
+      "id": "a_68a06b75",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
+      "pubDate": "2026-12-31 15:55",
+      "ts": 1798700136,
+      "tags": [
+        "금리·주담대"
+      ]
+    },
+    {
+      "id": "a_b3a72459",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "정초부터 금리 또 올리나?…내년 1월에도 물가 3% 오른다는 한은",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCdlROTFp3N1I4VGh3aTJFRzZ2R3c3d0d3aVdQMGtmOG9nb3VFNXJqejJRYWt5NVplYUt3U20xbTZVNkZDYWMwaGZzREVfUDdIbVloUERn?oc=5",
+      "pubDate": "2026-12-31 15:41",
+      "ts": 1798699270,
+      "tags": [
+        "금리·주담대",
+        "물가·유가"
+      ]
+    },
+    {
+      "id": "a_12ab9dee",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+      "source": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjS3JTbHRPdGRvWXg1TnhzV1lGWVE0OTVRdHByT3NLYkxnak9MbEFIcGZjeDlhdXFMOUI0UVpzU0NrV1pnZ0tlZUJ6MHNNMXVDbTdiZjJB?oc=5",
+      "pubDate": "2026-12-31 15:30",
+      "ts": 1798698618,
+      "tags": [
+        "AI에이전트"
+      ]
+    },
+    {
+      "id": "a_86598a36",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "NIA, ‘2027년 12대 AI·디지털 트렌드’ 발표…AI 활용 성과·신뢰성 주목",
+      "source": "테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RbFpvZURHRW9ISHI5Sm1tRWlRa1JpZHV4UG5uY21fNEwtVUduUHlnZXdtb3hnQVJzWVQ3LWhzaXd6WlJWR21VamtQN2tUUkpoUHdkMkxHQ3J3TWJhck1PZDJfbUpnSFJK?oc=5",
+      "pubDate": "2026-12-31 14:54",
+      "ts": 1798696474,
+      "tags": [
+        "AI·에이전트"
+      ]
+    },
+    {
+      "id": "a_bd3cf91e",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "미국 Fed 1월 금리 인상 유력...FOMC 의사록 \"추가인상 의견다수\"",
+      "source": "CNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUXRsbXZYSzFFREFhSVRCWjN6Nl9FU05adjZ0NWNzQ0Zvb3FLSHgtaXpwSWgzSk8tUHNRZWVBZ25CVVpTdEdIbE5CcG1ycFJGNzNob0lIOVFxMkdWZTUwdlRFWE5oYWZmbERIek14Sm1xQThKTHVR?oc=5",
+      "pubDate": "2026-12-31 14:03",
+      "ts": 1798693400,
+      "tags": [
+        "금리·주담대",
+        "연준·미국"
+      ]
+    },
+    {
+      "id": "a_107b6553",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "마이크로소프트, AI 에이전트 활용 해킹 실태 공개…공격자 서버 수백대 분석",
+      "source": "디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmc3BVcDl1bGtaYTNlSzBjMDYyUWRROThDNmdFb2NGWmtIZERHWjMwLXVyTHRyNVhhOVpBdkp6U21hQ0pINlhpaWhUbmFPSUFBLXdkYVZjdEhHMmtnamZrajhjUFdUTk0zRHdxUW5kU0RWdDA?oc=5",
+      "pubDate": "2026-12-31 13:22",
+      "ts": 1798690920,
+      "tags": [
+        "AI에이전트"
+      ]
+    },
+    {
+      "id": "a_98b91565",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "\"1월 소비자 물가 3% 내외 높은 오름세 지속\"...한국은행, 내구재 개인서비스 등 근원물가 중심 높은 오름세 이어갈 전망",
+      "source": "비욘드포스트",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtTXBIMmxEc2NyS0VFX01VOExIb2I2ZThqLTEyMTJVOW1SdFdzZ1dOM0ZGa3VlRC1xeWJVRkx4b2dyX0MyX2tEb25YcHRScGVTdmh3RnhhdkxuLVRPRVkzSG53MzBhNGozYU9FbWJ5Z3JrNWYzSjlMWTA3Snc?oc=5",
+      "pubDate": "2026-12-31 12:31",
+      "ts": 1798687898,
+      "tags": [
+        "물가·유가"
+      ]
+    },
+    {
+      "id": "a_8389010b",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5naTUzcmdjNE9BdUtBUENFSmRnTmpGdlRQVmhtR1M2eGpOX05fdktTcmVBMHV3aEFiYWQyc1UwRnk4WHhONkJTa0VidmFBTlUzU0pocjI1eHVMMTE3MXc?oc=5",
+      "pubDate": "2026-12-31 12:13",
+      "ts": 1798686780,
+      "tags": [
+        "금리·주담대",
+        "연준·미국",
+        "물가·유가"
       ]
     },
     {
@@ -486,8 +701,8 @@ window.__BRIEFING_DATA__ = {
       "category": "ai",
       "catLabel": "AI·에이전트",
       "headline": "AI에 쇼핑부터 연구개발까지 맡긴다…내년 핵심과제는 'AI 통제'",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbmtOZmplYkNHSWJXR0lROXFhcEtBY3MzdHpjOFlrZzRlNW52aXQ5YTRocE5oWVR6dWNhZ3lKSTdBQzloa1VxNnFyN2xsNUE0VWc?oc=5",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNzlFX1pnVXlySWJrdGJ0b3MzOFRyRFQzOVBSUXBHVGFoVVJhVjFwU3FfZmRJTWJaWkhDVnZlZHBJTGZHM2R5TmhWWUs1SjdiQzUtLXU1bkVkTzTSAWBBVV95cUxQTzhHaWxKcjJFWHoyVHpJNXR5R2tkeUVEUDVOdXcyS0FMSzA1QndSMDVFX3VsaGpHemlBaVBDRGJiT3ZOTGRySXVDYjNkUDlFWEp4NjMxSnhFd3AzQ3dudkg?oc=5",
       "pubDate": "2026-12-31 10:52",
       "ts": 1798681950,
       "tags": [
@@ -508,30 +723,31 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_d4b13f76",
+      "id": "a_9bf4dbaa",
       "category": "macro",
       "catLabel": "경제·금리·환율",
-      "headline": "미국 연준, 내년에도 공격적으로 금리 인상 가능성 '한은 대응 주목'",
-      "source": "베이비타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMUk9mR2dPMkFrYjFQQURSVTNxYVBLOFpYYkJOanprVmFZM0J0LUJvaGFIdmVXdHpTbExyb0laZmtseEc4T1pTclNpcE45OXlhUllsQnVkRk1HenNnbUE0N2EteHJfSHlaX3VBVg?oc=5",
-      "pubDate": "2026-12-31 10:27",
-      "ts": 1798680458,
+      "headline": "미국 연준 12월 의사록 공개, 참석자 대다수 2027년 추가 금리 인상 필요성 공감",
+      "source": "허프포스트코리아",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xbXBUNUxDOUF4QkxfN0lYV2JqU20tVUxDc2NsQ0taQ2RBTGZfankwUVRvbEhFb00wUjRVSHdMTUVQU291NkR3enpEV2NMUW5BWXVhMmZYQQ?oc=5",
+      "pubDate": "2026-12-31 10:30",
+      "ts": 1798680641,
       "tags": [
         "금리·주담대",
         "연준·미국"
       ]
     },
     {
-      "id": "a_e171ca0c",
+      "id": "a_d4b13f76",
       "category": "macro",
       "catLabel": "경제·금리·환율",
-      "headline": "한은 \"내년 1월 소비자물가, 3% 내외의 높은 오름세 지속\"",
-      "source": "뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FZk5SaVNma2ViT0stUFNjdTV2QzlKOVJqV1pYY2hpc3lwMWg1elJMZ2RMY3ZFY3dWbXhpSTZpcHQ5YUhZeGtXREpmQVRTZi1BdUpLaEZsQmE3OWlyeGc?oc=5",
-      "pubDate": "2026-12-31 10:21",
-      "ts": 1798680060,
+      "headline": "미국 연준, 내년에도 공격적으로 금리 인상 가능성 '한은 대응 주목'",
+      "source": "베이비타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TXV6cElWS0gzdC1nYzNhZDRjX3dETUdya2RIaWRRQ3VQcXNseUdoZk54VU5sR3I3Q09nUzVwS2FmT0Y0QVp6aEY3R1FiN3poaERjTWYwZXlxNF8xaGp2dzRRTXZPQXFHUW1ndENB?oc=5",
+      "pubDate": "2026-12-31 10:27",
+      "ts": 1798680458,
       "tags": [
-        "물가·유가"
+        "금리·주담대",
+        "연준·미국"
       ]
     },
     {
@@ -562,33 +778,6 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_3e859be4",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "미국 증시 정상 개장, 채권은 왜 먼저 닫힐까요?",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxvU2ZzbWMzWFEwV242azBLNGstT2g4R2tCbTVCeF9nZ20tOXdNQlJmUzdxdDEzOG9hSmdYRnQtalRxTk5yNkdjTDdxRUZpVENEVVhrNXhQeVlNcTY2Q04xRXVjTlRfQ0pVSHlDUHpKQzFnNktWS2FTYXdSN1M1dklXTGR5b0MtVTJLTm5JTFc?oc=5",
-      "pubDate": "2026-12-31 10:04",
-      "ts": 1798679040,
-      "tags": [
-        "금리·주담대",
-        "코스피·증시"
-      ]
-    },
-    {
-      "id": "a_a4202427",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 “내년 1월 물가 3% 내외 상승 전망”",
-      "source": "이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMktWUS1pSno4aFlvVmhQRnFlOVJwQ0VZLVNRbXI1b01tX2E3Y0I4aVo1NmhWOHQ4cW9HbmFTUlRIZHU2WG1STFNXUDJDeVZOaUlVeUo5cVBnUmdEYjZZN1BWMXdfOU1XM3VuVDY3dHHSAXRBVV95cUxNVThQa2Z3WmFBellNWnZMbVYwMTJZeUtBcldydVd0dy1oQ3Zab0lxc2Y2bHlXN0hUb2Z2UGNQeFRLbHZ4U1ViX3JiNGRKdzdrWmdQWTlqMmlSMkgtczhvckNqTU01eUcydXV6VVcwWUNGZkg0Uw?oc=5",
-      "pubDate": "2026-12-31 10:00",
-      "ts": 1798678800,
-      "tags": [
-        "물가·유가"
-      ]
-    },
-    {
       "id": "a_0ecdfc67",
       "category": "macro",
       "catLabel": "경제·금리·환율",
@@ -615,79 +804,14 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_80586b7c",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "주요 예측 시장... 내년 美 금리 인상 전망 엇갈려",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5S0tzNVRxdkdySExqNG1scENGYTg2LVJIOTV3Ylg3X0hJM3E5bEJtb2ZqcXN2U1VlTzA2V3I5Q0ZadzhQWnl5dzRSV1dCY2NQOVVPRUswNUFWUQ?oc=5",
-      "pubDate": "2026-12-31 09:44",
-      "ts": 1798677889,
-      "tags": [
-        "금리·주담대"
-      ]
-    },
-    {
       "id": "a_8475c519",
       "category": "macro",
       "catLabel": "경제·금리·환율",
       "headline": "한은 \"소비자물가, 내년 1월 3% 내외 높은 오름세 지속 전망\"",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSR1d4SnUzNVZ3aHFscVBVbUpGUXVjbXFpekdzUWpVNi13b05VLU1adjdrZFVwVmVwWTNNV195ZjZiYnFXdFBlTS1Ud0xicV9FaUE?oc=5",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UdE5vN0taaENUb1NoVWcwbEozTy1jWFNGWk15eW91MUQ1UG5rbl9mUHRVWnNKamk3TUY5S2l0X3ZFTzZrY0pnM3RUOUxiMTVzdEJwbkJIRUY0M1HSAWBBVV95cUxOQXVIazdOOVRrRUU4RkIzU0F6UVVSbzVqMHp0YW5GMlc3X3BMcmp3c2lFUk1Cb0hVbzMwZnhOcENqSzk2bGJrYlNmaTZCU0R2ZWVla2N3N2l0Z2U5X3ZhUTM?oc=5",
       "pubDate": "2026-12-31 09:43",
       "ts": 1798677833,
-      "tags": [
-        "물가·유가"
-      ]
-    },
-    {
-      "id": "a_7bdbead1",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수",
-      "source": "뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSY3BPOWNjWHVKZ0JKOWdaNWNlUEtHTkZ0RDE1eWxhal9wY0VWYzQ3WlBDbjA0dHp0RVQtOEZTbFJLZjlQWlhMZTZ3RFF0LXdDZ0hrbDB6a096eHZBMnc?oc=5",
-      "pubDate": "2026-12-31 09:41",
-      "ts": 1798677660,
-      "tags": [
-        "환율·달러"
-      ]
-    },
-    {
-      "id": "a_966a07c4",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "AI 에이전트 이용자 두 달 새 50배 급증…정부 긴급 가이드라인 발표",
-      "source": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SX3hJTkhaTV94OG9KWnJDVVVDcGxxTURxZEVkUi1FSmRnMnJiSDN4TXl6cXpNaThpZGhxR3ljM1lHbVpRZWtCbTJwd0MwdGp5M2fSAVNBVV95cUxNUjhxMzcxRGtKNlpoeTFqeVZIcGFMRjhWZU5Qc21Dbnladk96QXB1SDVZcjJEREhfNFhWcENiX19zUncwbnlOZkJYVW1jdmJCLUoxSQ?oc=5",
-      "pubDate": "2026-12-31 09:39",
-      "ts": 1798677592,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_c3d0da08",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 \"내년 1월 소비자물가 상승률 3% 안팎 지속\"",
-      "source": "서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1dktBRC1vR0p1SlM0TWVyVm5SM0NjNkVDTm4wNVNGZkhkMk56X21HcDVqZ20zT19jeWN2TWxGUDRVQlVhN2F5b19FRDRGV3A1emJRLWhYdkpTajRPbTJaZ2NpNXUxdHR0V2c?oc=5",
-      "pubDate": "2026-12-31 09:36",
-      "ts": 1798677365,
-      "tags": [
-        "물가·유가"
-      ]
-    },
-    {
-      "id": "a_82c4efd2",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 \"내년 1월 물가 3% 안팎 상승…근원물가 상당 기간 고공행진\"",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mWU9JNmtnbXpmLTBGZUVxYUhFa2Z2ay1iSlk1c2VqN3k4S29IRlZHWGdhLUxnY1g3OWR5NnFzcXp2VjJIZDVxcUV0Q2NweDFHRDdTdk1tRXJkQQ?oc=5",
-      "pubDate": "2026-12-31 09:35",
-      "ts": 1798677339,
       "tags": [
         "물가·유가"
       ]
@@ -707,75 +831,6 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_d8075d52",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 “내년 1월 소비자물가 3% 안팎 높은 오름세 지속”",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KaERqQW1jM1VxcVFrUFYwbldNSDNjWEc1QXJaREkzcUVscjhPWlNXd0p3Z3VJMGlIOURXY1lveExsMENwSEFkTXlsMjlrLWRhN2tQUW81RDhoeTg?oc=5",
-      "pubDate": "2026-12-31 09:20",
-      "ts": 1798676400,
-      "tags": [
-        "물가·유가"
-      ]
-    },
-    {
-      "id": "a_119b9e5e",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 \"내년 1월 물가 3% 내외…높은 오름세 지속\"",
-      "source": "www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1icl9jRkh6elR4TExUWHg1a2NYTkNSWWp0bDlpUEpMU3J5TnJRa05QUVJVVE1aOEVOYnoyWWlXWEcwYW5CdzQ3OTd2ZzZWcjJybWVwRVVKNFBTNGVyM0xDTGVKbHVUMlBT?oc=5",
-      "pubDate": "2026-12-31 09:18",
-      "ts": 1798676313,
-      "tags": [
-        "물가·유가"
-      ]
-    },
-    {
-      "id": "a_6418074b",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "[해외시황] 뉴욕증시, 연준 추가 긴축·AI 불확실성에 '하락'…나스닥 0.83%↓",
-      "source": "프라임경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02NlFPS1dFakpoanlEQnVFZDE1eGRJYVE1ZWMtNWkwNVctQThaSXlGbzdTVW1OdUpjMjBUcWM1Qmo2OXQ1WGJSZzhWdFJPM0NRTE9PWXVuVkpUb1ZiMEo5Mw?oc=5",
-      "pubDate": "2026-12-31 08:23",
-      "ts": 1798673031,
-      "tags": [
-        "연준·미국",
-        "코스피·증시"
-      ]
-    },
-    {
-      "id": "a_77bfb099",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "[채권/외환] 연준 '빅스텝' 가능성에도 美 국채금리 혼조…달러, 유로 대비 22개월 만에 최고",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40ajNsTldDR19KZmpDNTgydGZ4ejhNVHB0YzBfUmREaEJpRlkxdjJWQm03N2U1ZkNhdVJ6eXZjWWhpUUdIcUEzWFd3aGt5LVlmVGkzdWE3VjZ6bkFS?oc=5",
-      "pubDate": "2026-12-31 07:28",
-      "ts": 1798669680,
-      "tags": [
-        "금리·주담대",
-        "연준·미국",
-        "환율·달러"
-      ]
-    },
-    {
-      "id": "a_c0ddbefe",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "[뉴욕증시 브리핑] 다우존스 493.43포인트 내림…국채금리 급등 속 일제히 하락",
-      "source": "센머니",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44OWFxRm5MaVc1ZVhXZExUVmdrVnZiMmhGNVI4QWh1RExoZDdLcmhkeHRZY1Y1NE10ckV6Q3JrbHRQMXFvTHpXZnJuSWFlS3M?oc=5",
-      "pubDate": "2026-12-31 07:01",
-      "ts": 1798668061,
-      "tags": [
-        "금리·주담대",
-        "코스피·증시"
-      ]
-    },
-    {
       "id": "a_d0ac14f3",
       "category": "ai",
       "catLabel": "AI·에이전트",
@@ -784,19 +839,6 @@ window.__BRIEFING_DATA__ = {
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10aVg1Vy1GTnhhRUk2UWZkZUZLb1l0V2lJNF92OHFMWV9WeHV5VXFWbWExcUR6VG02RV9iRFJlaTJ1NDE4N24ycVZPeFp2b01qdU56R1RydHFzV1M1dFA2bFZOcmhURUNOVkhnVnBKWFhzLUk?oc=5",
       "pubDate": "2026-12-31 06:57",
       "ts": 1798667842,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_8d33db31",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "AI 에이전트 권한 남용 막는 ‘외부 거버넌스 8대 보안 통제’",
-      "source": "지티티코리아",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Fby0xX05mLV8zQWo0OXNHQnBpdDlsVmJEaWIxbE5PV1dnQ2xyR2JZY01BUHFqWWxad3dURVkyYUpKTkt5QUttNmttME1Mc0ZoVmI0YmZwX0loOWpsbjRCdzZlNlh5eFdwaFE?oc=5",
-      "pubDate": "2026-12-31 06:30",
-      "ts": 1798666200,
       "tags": [
         "AI에이전트"
       ]
@@ -841,58 +883,6 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_b35d2389",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "원자력硏, 자체 AI 에이전트 플랫폼 구축…임직원 대상 서비스 시작",
-      "source": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSYTlPZFg1dmNOM1JOS1ViUHJjcHRQcEpILTdBcE1KVGhZR1JiUUNDN0hMZ2dkQVFDUHNkY2E5VTREMnMwM0FJczBKQ3pha2NxblIwTkI4LVMxN2s?oc=5",
-      "pubDate": "2026-12-30 18:14",
-      "ts": 1798622095,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_ffeb90ac",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "\"AI 에이전트도 팀원\"…해시드, 1인 창업자까지 투자 검토",
-      "source": "유니콘팩토리",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vYzJmeGhzekhtdmRKOEVUX0cwdUNvUXAyTThHVnZIWUplR0JNZDMxbXJ3SlQzcS1aMDNDNElMX0hTUGg0dGFCanlMRzIzenU0NktCWmJUM2RVYllVM25QZUF4Vi1iTE1tUE1zZA?oc=5",
-      "pubDate": "2026-12-30 18:03",
-      "ts": 1798621380,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_8a2c578b",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "금융권 AI 에이전트 시대 준비…안전한 도입 위한 단계적 실증 추진",
-      "source": "아이티데일리",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44dS1ETjRFQnR1Mk10VmpBSXZ1c0hQcnRCV3VsUHZUZEVKLWtjb01SdVUxbjlzMmQwaDRYMFBOUmlOcURST05ZdzJ1X0Uzb2JidEJLaFVuajA4WGxYenIyRjJtdl9RVkYz?oc=5",
-      "pubDate": "2026-12-30 17:41",
-      "ts": 1798620068,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_cf4dcabf",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용",
-      "source": "AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05QWhxZjk5d0ZGbE1BTElDNC1XU2p0X3JfazlESXlDSml5WTVMSDZmUUEyY2M5bl9BNHFpblJiaG5KR2dFOGlfdkpUWlRCOHowSFpTTTE2eTZHYjZfeUU2b25TSFpHU2lxaGc?oc=5",
-      "pubDate": "2026-12-30 17:10",
-      "ts": 1798618224,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
       "id": "a_d889cddd",
       "category": "macro",
       "catLabel": "경제·금리·환율",
@@ -903,47 +893,6 @@ window.__BRIEFING_DATA__ = {
       "ts": 1798614804,
       "tags": [
         "연준·미국",
-        "환율·달러"
-      ]
-    },
-    {
-      "id": "a_9482c7e7",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "[2027 전망] AI 투자에 미국 내년 2.4% 성장 전망…연준 관리 17명, 2~3차례 금리 인상 예상",
-      "source": "아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbThlTWRDVGZuVk4xSm4xeExZdjVlSmc3QWhGNjBOUlM4UDRudWdwNHpGNkFQXzQxdFlNZEJidGxaNUpPc1YzZU12bV9uakxGcW9mQ2U4WUlMY25ZQ0VESDBXWndOVklEeUZRQ2RR?oc=5",
-      "pubDate": "2026-12-30 15:15",
-      "ts": 1798611346,
-      "tags": [
-        "금리·주담대",
-        "연준·미국"
-      ]
-    },
-    {
-      "id": "a_bc157a9f",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "원자력연구원, ‘KAERI AI 에이전트 포털’ 자체 구축…서비스 개시",
-      "source": "에너지플랫폼뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80ODJGdnRVZzNpSkxJUnl5NnFYbEVUYmNJblJkclp1UWotcmxycjlPTVRnaERqQ21YWmQ0Yk94QzQ5OXJLYmxOaDhUdDFFeFh3VGxNOXBRcEU3Yk5zS0FhUnV3eTBSYlpiLVM2R9IBcEFVX3lxTE9qekdfUHZfTGpPUktJQVVnZW5QOGtBNUgyNXZVUkRGbnNIcFBQWlE5ZndadHB0alVkNk5NODlCS2RVb1FiTHBWbHJvVWJVajY5bHE4S0V1ZTVEdlYzQTQ3dmFzcnRBNFhjZnJkZVFSWXg?oc=5",
-      "pubDate": "2026-12-30 13:38",
-      "ts": 1798605533,
-      "tags": [
-        "AI에이전트"
-      ]
-    },
-    {
-      "id": "a_85007e89",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "원-엔화 환율, 2원 이상 상승하면서 821원 대 회복…달러-엔화 환율은 미국 금리인상 전망에 162엔 후반대로 내려서",
-      "source": "산업일보",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pVkkzMUhWcS1sa0puVEdUekRad0dYNVU2eE8ta0cxSkNWNWxjUGdzMWNYNHdJek1QNklNd0F1SVRMMWs5?oc=5",
-      "pubDate": "2026-12-30 12:25",
-      "ts": 1798601136,
-      "tags": [
-        "금리·주담대",
         "환율·달러"
       ]
     },
@@ -974,16 +923,17 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_af5abbfc",
+      "id": "a_2635175b",
       "category": "macro",
       "catLabel": "경제·금리·환율",
-      "headline": "미국 국채금리 상승·기술주 약세‥3대 지수 동반 하락",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlS0ZvZ0p6ZHh0LUwwSlRmSWJQb1cxMTdwNlhuNzJ4a0liS3F4eU1ZY0FhM2l3a2NjOGlac0pMMG1kWlRVOWtEY0dkbTRZMG56ZVZqRnlVWkpKM1lhcnpmQ1c1ZHhTd3M2eTBSTF80UFRFUjJEVThDREl6d9IBe0FVX3lxTFAxR29oSlhNaF9XTG82QlRsR0ZNbzhHV0NyWHlvUndaNXh0MVhkNnBMMF9TR0RDWlgwR1ZxVE11dlh5ZGFnRm5KS2NCLWtDQ21EcUNDVy05WU81dnQtRGI2ei0xbjduYXpTMHZVLXRURFM0MFhraDE4RkhLQQ?oc=5",
-      "pubDate": "2026-12-30 07:43",
-      "ts": 1798584196,
+      "headline": "올해 폐장일 코스피, 장 초반 1%대 하락…미국 금리·반도체 악재",
+      "source": "시사뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zRUdtbEx5TFJHdWJYa0NUVU5CVzlRUUswQUJ5NV9ZamZXRy1Fa0lGNl9ja05Ea1Y3NTV3NXk0amk4SUFYX21mUDZkb2pGZTBnOHlKMWZRZnNVQWpTUnZqNC0tQQ?oc=5",
+      "pubDate": "2026-12-30 09:49",
+      "ts": 1798591750,
       "tags": [
-        "금리·주담대"
+        "금리·주담대",
+        "코스피·증시"
       ]
     },
     {
@@ -1083,6 +1033,34 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "a_23f6fe07",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "삼성전자, AI 에이전트 ‘스피카’ DX부문 도입…사내 업무 자동화",
+      "source": "아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRENremNReGhFS1hNdEpnci1YeTNjdTBEelJWUC12akZLNnJ6RVM1dWl0bVNUWjJoQWttNXdjbmxWU1Y5QVRYNnZXQWtkQV80QmI1ZllMVTFJMGVVMWtjeXVDdWlCd1Z3?oc=5",
+      "pubDate": "2026-12-29 15:42",
+      "ts": 1798526576,
+      "tags": [
+        "AI에이전트",
+        "자동화"
+      ]
+    },
+    {
+      "id": "a_29907675",
+      "category": "seoul_re",
+      "catLabel": "서울 부동산 전망",
+      "headline": "금리·세금·전셋값, 2027년 집값을 흔들 세 가지",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uU05pdW95cG90N3JWQjVyRElFT2FWSC1hV0d5LWZQdHF0cFFJaVhWblZxMlJ2aVhqZzdXMF9ocGdxdEFTQ1NJUDlaVVU0T1N2ckE?oc=5",
+      "pubDate": "2026-12-29 14:46",
+      "ts": 1798523190,
+      "tags": [
+        "전세·매매",
+        "금리·주담대"
+      ]
+    },
+    {
       "id": "a_cd6494ba",
       "category": "seoul_re",
       "catLabel": "서울 부동산 전망",
@@ -1136,6 +1114,19 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "a_ca11458a",
+      "category": "seoul_re",
+      "catLabel": "서울 부동산 전망",
+      "headline": "['26 부동산 10대 화두] 공급은 속도전, 규제는 고강도",
+      "source": "더팩트",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fSmVKc3JrdVR1VVkyWS1QZ01GaXJQeFNXZFlHVWxUWjFjTXh1M2YxdVBRWmpaUjN5UnlVNDVqcWw0dURPY2N2YmQ4VmFzamp0NkFKdGRrYUM4Z9IBVEFVX3lxTE5lMUY1QVBYYUtNYWdhVlRLMmliZ3VXamdjZkV6VkFnOWs0U09WZm5FWG5sbVR2dmhod2R2c1BkNFdKa3YwbUJMejN4RE1HTVNBUkJqbA?oc=5",
+      "pubDate": "2026-12-29 00:00",
+      "ts": 1798470003,
+      "tags": [
+        "서울 부동산 전망"
+      ]
+    },
+    {
       "id": "a_33d4cb60",
       "category": "ai",
       "catLabel": "AI·에이전트",
@@ -1176,6 +1167,20 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "a_f102c057",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "한국은행 내년 금리, 물가에 맞춘다…올해 세 차례 인상",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRjEwcDdaMWpLVXdmeFRYSEFHcUhYeHpFcTNQbDVXM2tqMEgyUjhRWXA1X2xaTy1VdlJPeFBTbXk5aTh6OV9rMkwxQ0FPNEhyMjloaW0wMXh1ZnowX0xQZGFvWmxNNGVX?oc=5",
+      "pubDate": "2026-12-27 15:10",
+      "ts": 1798351800,
+      "tags": [
+        "금리·주담대",
+        "물가·유가"
+      ]
+    },
+    {
       "id": "a_e0691e13",
       "category": "ai",
       "catLabel": "AI·에이전트",
@@ -1199,20 +1204,6 @@ window.__BRIEFING_DATA__ = {
       "ts": 1798344002,
       "tags": [
         "금천·관악 부동산"
-      ]
-    },
-    {
-      "id": "a_604ae938",
-      "category": "macro",
-      "catLabel": "경제·금리·환율",
-      "headline": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
-      "pubDate": "2026-12-27 12:00",
-      "ts": 1798340401,
-      "tags": [
-        "금리·주담대",
-        "물가·유가"
       ]
     },
     {
@@ -1271,32 +1262,6 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_06d4ec3f",
-      "category": "local_re",
-      "catLabel": "금천·관악 부동산",
-      "headline": "시흥4구역 공공재개발 2,530세대 정비구역 지정, 빌라·단독 소유자가 동의서 내기 전에 꼭 알아야 할 5가지",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQnhvTWVNSk43UGM0S0VSWDVXdzZtbTFqbUtoRnpweFBKODdjMHpvazBDT0xVMWZmSFQxbkM5djJTTDVFMFlmWFhFcUpGa2JDRVlad21ub2doa2hCREdUR0YzYkc3RExqWVpCUlduM2NNV1FUSmtoS1BLbkc?oc=5",
-      "pubDate": "2026-12-25 13:03",
-      "ts": 1798171380,
-      "tags": [
-        "재개발·정비"
-      ]
-    },
-    {
-      "id": "a_993194e3",
-      "category": "seoul_re",
-      "catLabel": "서울 부동산 전망",
-      "headline": "새해부터 서울 아파트 입주 가뭄 전망···1월 465가구 그쳐",
-      "source": "시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XQTE4Tks4OUhNV2pYUVo4T0VGWm1zMFNUTjdubXd0YlFTWFd2cmVKNE54TDIwMjEyYmo2eXBsVW5nbGRwX3Jwb1VZT1BOXzdmSGNlSl9mX3pseEt6bFViY0wzNVNIaWxNTXpJZTAxVDcxQdIBdkFVX3lxTE9IbkhETmFDTzhWb0Zhc1dYQWxSYXJHWmZUdUpKVktYSzhPUzRBX2pLZ29ubVRNTEY2Y1lSN1hOS0FLYS1WaVlzbF9LVWJ5VVBBYlpyV2xaQTJQOWxac3VsQWdtNEFNRUNSSFNlYjg1UGhqMTNJd0E?oc=5",
-      "pubDate": "2026-12-25 09:00",
-      "ts": 1798156800,
-      "tags": [
-        "전세·매매"
-      ]
-    },
-    {
       "id": "a_890403b5",
       "category": "seoul_re",
       "catLabel": "서울 부동산 전망",
@@ -1308,33 +1273,6 @@ window.__BRIEFING_DATA__ = {
       "tags": [
         "전세·매매",
         "금리·주담대"
-      ]
-    },
-    {
-      "id": "a_c8146ff4",
-      "category": "local_re",
-      "catLabel": "금천·관악 부동산",
-      "headline": "금천구 시흥4구역 공공재개발, 목골산 자락 2530세대 정비구역 지정 심의 통과…최고 30층",
-      "source": "데일리하우징",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aT3BPd1lhMTVBZWhwSlNnU19FdlJVbUNEU0RqQlJmZk9CNXpYTko1c25qWUl1cWhicXlfXzR6UU1QQ1luYTlpM2ZSeTBzWXhNaUpha0l0WFJhSWVfUlN2T0VfZFlxNFh0X3VlNQ?oc=5",
-      "pubDate": "2026-12-24 17:00",
-      "ts": 1798099200,
-      "tags": [
-        "금천구",
-        "재개발·정비"
-      ]
-    },
-    {
-      "id": "a_1a7e009e",
-      "category": "ai",
-      "catLabel": "AI·에이전트",
-      "headline": "Google Antigravity에서 Swarm과 Orchestrator를 한 팀으로 실행하기",
-      "source": "Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDFybUFUWkgtXzhVdk5HUnVFR1hjLS1pRC0zN0syUGswT2dIVnJQak1sRGJwRVBVTDY2ZXVnLTNqUzNhcGhSNUNwNm9QNTNDSlJIMjFaNnJzVm83dkJpRGtwVlVHOTVBQ0lPQ1NrUmRJZV9rbGFWMTFmVFdDSk1XVEVjenUyLUxoeWY4cnRDOG9nY0RJa19lNGsxc2tnR3Vkb2VpUWtHMTBDT1VrS1hwVUpCcVI2VDQ?oc=5",
-      "pubDate": "2026-12-24 16:27",
-      "ts": 1798097222,
-      "tags": [
-        "안티그래비티"
       ]
     },
     {
@@ -1379,6 +1317,19 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "a_1a7e009e",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "Google Antigravity에서 Swarm과 Orchestrator를 한 팀으로 실행하기",
+      "source": "Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDFybUFUWkgtXzhVdk5HUnVFR1hjLS1pRC0zN0syUGswT2dIVnJQak1sRGJwRVBVTDY2ZXVnLTNqUzNhcGhSNUNwNm9QNTNDSlJIMjFaNnJzVm83dkJpRGtwVlVHOTVBQ0lPQ1NrUmRJZV9rbGFWMTFmVFdDSk1XVEVjenUyLUxoeWY4cnRDOG9nY0RJa19lNGsxc2tnR3Vkb2VpUWtHMTBDT1VrS1hwVUpCcVI2VDQ?oc=5",
+      "pubDate": "2026-12-23 17:00",
+      "ts": 1798012800,
+      "tags": [
+        "안티그래비티"
+      ]
+    },
+    {
       "id": "a_9135d4c2",
       "category": "seoul_re",
       "catLabel": "서울 부동산 전망",
@@ -1405,6 +1356,32 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "a_f513990a",
+      "category": "local_re",
+      "catLabel": "금천·관악 부동산",
+      "headline": "관악구의회 양지후 의원, ‘건전한 부동산 중개문화 조성’ 제도적 근거 마련",
+      "source": "관악신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fZHhyTG5QcVBTZHJ6YnEtdjJxS1NBci1ZOEc4ZnNaN2Z1VWIydThKWld3ZGRSeWFCTkx0MHRLVlpRTGVDUVRzSzNVa1VZX0xVZDJaejE2aFZ0Y2NJLVJaY2tBRE9NQkEwcGc?oc=5",
+      "pubDate": "2026-12-22 17:48",
+      "ts": 1797929312,
+      "tags": [
+        "관악구"
+      ]
+    },
+    {
+      "id": "a_6e888273",
+      "category": "ai",
+      "catLabel": "AI·에이전트",
+      "headline": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+      "source": "GeekNews",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hWU1PcHA1Q1hoMHdZaGZ5MDBxaUt6QVpYTndBSExsQWZrY241YS1GYmk2NVlZOG80Y1BfSXVvcFJZaV9nU1Z4RmlGOA?oc=5",
+      "pubDate": "2026-12-22 05:51",
+      "ts": 1797886263,
+      "tags": [
+        "안티그래비티"
+      ]
+    },
+    {
       "id": "a_ebcc8071",
       "category": "local_re",
       "catLabel": "금천·관악 부동산",
@@ -1419,14 +1396,14 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_7c350627",
+      "id": "a_ddc64892",
       "category": "ai",
       "catLabel": "AI·에이전트",
-      "headline": "Antigravity에서 Looker 빌드 및 쿼리",
-      "source": "Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN000NFpNZ0YzeHFYR3lLbXRUaGJFX2QzenJaRXNtZnNDQ1ZjODRSNHJNUlRCTTdqLWdOazJwbGp2TDJPd2VIYXlYS1FOMXlaSWQ3bTNXZ2NFWmZMUFhVMkRjdWtldVk1UjVkVWs5WnY2NzlqY1VhN1hHeGpqbGd0RGNwdWotdEFvejRnZUNqWVhLLUFDbXpKNERrUk1FYTZ4c0Vpb2VMWW1NN2NlbWwzOUgtd1JRSkdlTU1J?oc=5",
-      "pubDate": "2026-12-19 01:40",
-      "ts": 1797612010,
+      "headline": "Google Antigravity, 웹에 실시간 음성 대화 기능 추가",
+      "source": "remio",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWdwaEZsUXFvb3RyZFh1T1FyY09YZ09BeGJGUXhobzFqZTBlYm9JdjVjdTVxNVBnRzhLR25ZQkJrOXNFMFNvRi1PbGlUbXdaX3VSY1ExQ2tsaDUyb210ZEZjUUI4R0hrSVJkSFBSWk90eUFweHBiczFZUFhEbUVvVzJpYnE?oc=5",
+      "pubDate": "2026-12-19 06:22",
+      "ts": 1797628972,
       "tags": [
         "안티그래비티"
       ]
@@ -1500,16 +1477,45 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "a_0999a761",
+      "id": "a_489e9d09",
       "category": "seoul_re",
       "catLabel": "서울 부동산 전망",
-      "headline": "[기획] 금리 올라도 서울 전월세는 뛴다",
+      "headline": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
       "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqY1Z0MU1ZdkFMRThfREdsY0pZU0hSWF9wTE1MQ1hhVk9sazNDSHI2RlF0YWg0V1ZUSXRmRXJtVXRTODdMR0stWHI2TU1Gd3lqV0VvdERERVBFQVVteThpS0ZOajY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
       "pubDate": "2026-12-10 17:00",
       "ts": 1796889600,
       "tags": [
+        "전세·매매",
         "금리·주담대"
+      ]
+    },
+    {
+      "id": "a_132efd7c",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
+      "pubDate": "2026-12-10 17:00",
+      "ts": 1796889600,
+      "tags": [
+        "금리·주담대",
+        "연준·미국"
+      ]
+    },
+    {
+      "id": "a_2c875b38",
+      "category": "macro",
+      "catLabel": "경제·금리·환율",
+      "headline": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+      "source": "네이버페이 머니스토리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5",
+      "pubDate": "2026-12-10 17:00",
+      "ts": 1796889600,
+      "tags": [
+        "금리·주담대",
+        "연준·미국"
       ]
     }
   ],
@@ -1570,7 +1576,7 @@ window.__BRIEFING_DATA__ = {
       "topicLabel": "안티그래비티",
       "title": "구글 안티그래비티 2.0 총정리",
       "channel": "Jay Choi | 인디해커 라이프",
-      "published": "10일 전",
+      "published": "11일 전",
       "duration": "6:04",
       "thumb": "https://i.ytimg.com/vi/1fi37Exy-LM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1fi37Exy-LM"
@@ -1587,37 +1593,15 @@ window.__BRIEFING_DATA__ = {
       "url": "https://www.youtube.com/watch?v=TY36db4hZbQ"
     },
     {
-      "id": "C9Za5Dw0cmg",
-      "topic": "antigravity",
-      "topicLabel": "안티그래비티",
-      "title": "구글의 AI 코딩 에이전트 ‘안티그래비티(Antigravity)’ 초간단 사용법 설명",
-      "channel": "월드드론",
-      "published": "1년 전",
-      "duration": "7:22",
-      "thumb": "https://i.ytimg.com/vi/C9Za5Dw0cmg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=C9Za5Dw0cmg"
-    },
-    {
       "id": "ZhL4G2QmTxQ",
       "topic": "antigravity",
       "topicLabel": "안티그래비티",
       "title": "구글 안티그래비티 무료로 회사 일 10개 시켜 봤더니 | 폰 원격·숨은 꿀팁·요금제까지 (실습 파일 무료 제공)",
       "channel": "오늘부터 AI 지나쌤",
-      "published": "5일 전",
+      "published": "6일 전",
       "duration": "10:08",
       "thumb": "https://i.ytimg.com/vi/ZhL4G2QmTxQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ZhL4G2QmTxQ"
-    },
-    {
-      "id": "7ryeO4zv_hw",
-      "topic": "antigravity",
-      "topicLabel": "안티그래비티",
-      "title": "제미나이 4 최신 사용법, 안티그래비티 무료 세팅과 필수 스킬 총정리",
-      "channel": "AI 언박싱",
-      "published": "6일 전",
-      "duration": "11:27",
-      "thumb": "https://i.ytimg.com/vi/7ryeO4zv_hw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7ryeO4zv_hw"
     },
     {
       "id": "24qQzvD7UP4",
@@ -1629,6 +1613,28 @@ window.__BRIEFING_DATA__ = {
       "duration": "14:03",
       "thumb": "https://i.ytimg.com/vi/24qQzvD7UP4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=24qQzvD7UP4"
+    },
+    {
+      "id": "7ryeO4zv_hw",
+      "topic": "antigravity",
+      "topicLabel": "안티그래비티",
+      "title": "제미나이 4 최신 사용법, 안티그래비티 무료 세팅과 필수 스킬 총정리",
+      "channel": "AI 언박싱",
+      "published": "7일 전",
+      "duration": "11:27",
+      "thumb": "https://i.ytimg.com/vi/7ryeO4zv_hw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7ryeO4zv_hw"
+    },
+    {
+      "id": "kan_mU--mYE",
+      "topic": "antigravity",
+      "topicLabel": "안티그래비티",
+      "title": "(가이드 제공) 99%가 모르고 있는 2026년에 꼭 알아야 하는 구글 안티그래비티 8가지 기능",
+      "channel": "신영선의 AI탐구",
+      "published": "10개월 전",
+      "duration": "23:10",
+      "thumb": "https://i.ytimg.com/vi/kan_mU--mYE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kan_mU--mYE"
     },
     {
       "id": "4fA8EE1FlIM",
@@ -1653,28 +1659,6 @@ window.__BRIEFING_DATA__ = {
       "url": "https://www.youtube.com/watch?v=_e9sae0L-AA"
     },
     {
-      "id": "ltVWywCyyws",
-      "topic": "agent",
-      "topicLabel": "AI 에이전트",
-      "title": "🟣⚪️ 01. AI 에이전트 시작하기 : AI 직원 만들기(1)",
-      "channel": "모두잇 • 박옥경 강사 수정쌤",
-      "published": "2개월 전",
-      "duration": "6:26",
-      "thumb": "https://i.ytimg.com/vi/ltVWywCyyws/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ltVWywCyyws"
-    },
-    {
-      "id": "GSO5I8wWBWA",
-      "topic": "agent",
-      "topicLabel": "AI 에이전트",
-      "title": "클로드, 챗GPT, 제미나이 하나로 연결? 미친 AI 에이전트 만드는 방법 ㄷㄷ",
-      "channel": "에알남, AI 쉽게 알려주는 남자",
-      "published": "2주 전",
-      "duration": "16:54",
-      "thumb": "https://i.ytimg.com/vi/GSO5I8wWBWA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=GSO5I8wWBWA"
-    },
-    {
       "id": "MkScRelUMhQ",
       "topic": "agent",
       "topicLabel": "AI 에이전트",
@@ -1686,15 +1670,37 @@ window.__BRIEFING_DATA__ = {
       "url": "https://www.youtube.com/watch?v=MkScRelUMhQ"
     },
     {
-      "id": "p2jP5-r07CI",
+      "id": "9xAE1XQfHS0",
       "topic": "agent",
       "topicLabel": "AI 에이전트",
-      "title": "AI 에이전트 이거 하나면 충분합니다! Genspark 실전 활용법 20가지 (최신 가이드)",
-      "channel": "오빠두엑셀 l 엑셀 강의 대표채널",
-      "published": "11개월 전",
-      "duration": "49:33",
-      "thumb": "https://i.ytimg.com/vi/p2jP5-r07CI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=p2jP5-r07CI"
+      "title": "에이전트 핵심 개념 4가지, 12분이면 AI 대화에 낍니다",
+      "channel": "커리어해커 알렉스",
+      "published": "1개월 전",
+      "duration": "12:16",
+      "thumb": "https://i.ytimg.com/vi/9xAE1XQfHS0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9xAE1XQfHS0"
+    },
+    {
+      "id": "sttMT6QONDk",
+      "topic": "agent",
+      "topicLabel": "AI 에이전트",
+      "title": "Chatgpt work와 Claude cowork, AI 에이전트의 미래",
+      "channel": "AI 겸임교수 이종범 ",
+      "published": "5개월 전",
+      "duration": "9:15",
+      "thumb": "https://i.ytimg.com/vi/sttMT6QONDk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sttMT6QONDk"
+    },
+    {
+      "id": "GSO5I8wWBWA",
+      "topic": "agent",
+      "topicLabel": "AI 에이전트",
+      "title": "클로드, 챗GPT, 제미나이 하나로 연결? 미친 AI 에이전트 만드는 방법 ㄷㄷ",
+      "channel": "에알남, AI 쉽게 알려주는 남자",
+      "published": "2주 전",
+      "duration": "16:54",
+      "thumb": "https://i.ytimg.com/vi/GSO5I8wWBWA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GSO5I8wWBWA"
     }
   ],
   "auctions": [
@@ -1712,6 +1718,18 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
+      "id": "auc_985f558d",
+      "headline": "관악·서초 원룸, 실거래 반값부터…서울 오피스텔 경매 6선",
+      "source": "땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OU3M3NWNtVENiUDdSdlAteVVGaXRtSS03VmV2aWZCMzlRcjM3QktrUWJCeHpnU1dfZVZCdFNCMUFQMXdxckN3RVFzWjlRdkhhUW9scGVHQ1o1WU9RZExsZGRlNVduODRxWjhiOVljS3Fsb1BXRWVVR0paWk5kMEXSAXNBVV95cUxOWGJMU0wyUVVySlZteGJ0WVhnM0lKVFZLZkdiaVZkcVpoaGJJazRCVndlZmhwTEQtdlRhYXY1Q3JDdXZrZmlqX0U0UHdwVm14TlpsQ2J4MjFQc2ZfUWtjemluclJYQjNybjFKMVdZQ1ZVcjM4?oc=5",
+      "pubDate": "2026-12-20 06:00",
+      "ts": 1797714000,
+      "district": "관악구",
+      "tags": [
+        "경매"
+      ]
+    },
+    {
       "id": "auc_5e78bbad",
       "headline": "\"빚내서 산 집, 빚 못 갚아 경매로\"…서울 아파트 경매 급증",
       "source": "뉴시스",
@@ -1722,6 +1740,18 @@ window.__BRIEFING_DATA__ = {
       "tags": [
         "경매",
         "아파트"
+      ]
+    },
+    {
+      "id": "auc_0464484b",
+      "headline": "집값보다 무서운 ‘이자 폭탄’…서울 금천·구로·도봉서 무슨 일이",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ZjBtNFlzUkVnLTVPa1hPRU5Zd0ZNTVVuNE9fQkxfR0hpRlpDbVM3Zy1WQ1EwTlRtaDZEcU5XMHpHZnk5Q2F6X2ExMksweDdPcDNDdE1aNzd1M253dEk4TEl2c1QyUUp4eHRGNEtBWmRyTkXSAXdBVV95cUxOY3VzYldlRmlfOEVnb2xMSXNyd2NvTDNiZ0RvZGJzOVVidGhuUkhUejFkSjJJVG9tWjRVUVlobzY2SFc0ZXljdXRzY0hrOGNEaUcwbWJ5aDRMdi1LM21xYTJYMEticC1xUE9lZkZhNGpOT1ZTN05fcw?oc=5",
+      "pubDate": "2026-12-18 15:26",
+      "ts": 1797575173,
+      "district": "금천구",
+      "tags": [
+        "경매"
       ]
     },
     {
@@ -1818,33 +1848,6 @@ window.__BRIEFING_DATA__ = {
       ]
     },
     {
-      "id": "auc_cf6c9d5a",
-      "headline": "[끝나지 않은 전세사기] 서울 강제경매 3건 중 1건 강서에…전세사기 후폭풍 여전",
-      "source": "아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYd0lOYXFMN1BCajNGQjlDS0VfOWdJeGNZMDY4Nnk0YUhYbVZwWUxhWUQ5VEhuMUpLSURVN1hwUXJDLWNWSWMzdXFlc3NZd1RCTzlzRFhQX3RfZw?oc=5",
-      "pubDate": "2026-09-29 16:00",
-      "ts": 1790665200,
-      "district": "서울 서남권",
-      "tags": [
-        "경매",
-        "HUG·공매"
-      ]
-    },
-    {
-      "id": "auc_ef683d3a",
-      "headline": "송파 가락동 빌라가 2억대…동작·송파·관악 서울 HUG 빌라 경매 6선",
-      "source": "땅집고",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VjlVRzFlc0ZVdi1mRXNBUjZCdjUwZldCeWpVb1FqREo0ZFVCYjkydkdnWFNGbGJLb3hPVVNxanVlXy1QNlRvRWVWX2VlaHA2b2pOVkdjTjRMQk9tMk52cGVPTW1OejgtOFVqUk5mQUk5b25jem01c0d6VXh5MDTSAXNBVV95cUxPYWZncUNEaFp0WWstMGhvemVvSTlXcjhKTEFtaUs2dWVndTVHa0drbW1HYmNhUWdrM1BCYXFNcFgyQlh6STZLcnFLWTcybWxMejNDa19HSHZXMHNoWHMtTGtqRVZPU2d0ZktfMTJwclA2dzJR?oc=5",
-      "pubDate": "2026-09-09 16:00",
-      "ts": 1788937200,
-      "district": "관악구",
-      "tags": [
-        "경매",
-        "빌라·다세대",
-        "HUG·공매"
-      ]
-    },
-    {
       "id": "auc_94a99312",
       "headline": "세 부담에 초고가 주춤…서울 아파트 경매 '15억 이하' 강세",
       "source": "신아일보",
@@ -1860,6 +1863,54 @@ window.__BRIEFING_DATA__ = {
   ],
   "editorials": [
     {
+      "id": "ed_1159f5c4",
+      "headline": "경제도 민주주의도 재도약 원년으로 삼자",
+      "source": "서울경제",
+      "mediaGroup": "econ",
+      "mediaGroupLabel": "경제지",
+      "topic": "econ",
+      "topicLabel": "경제·금리",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrbTFFQ0tLc3pFcEhDZXdwUHlpMVpranpXajlxMnVqeGpCbDgtQy1YYmlRVGhWLVNOUlAwdEpxd2xOSDZRQ0lDV25HbkdNc3hJY0HSAVNBVV95cUxPaWIwV1NQaEJNcTRVUERxemxnTm8tMThxd3ZRbHRPWUtCVVd3bWZkWGFXd0huS01nY0JNTjhyVDY5akh0T1BPX0VCVV9BQlUtWlhLYw?oc=5",
+      "pubDate": "2027-01-01 00:01",
+      "ts": 1798729265
+    },
+    {
+      "id": "ed_1a36205a",
+      "headline": "불확실한 세계, 양극단의 정치",
+      "source": "동아일보",
+      "mediaGroup": "major",
+      "mediaGroupLabel": "종합지",
+      "topic": "society",
+      "topicLabel": "정치·사회",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PUHZuZEZzQ1dhd25fWERqcENCZ0xvcERqSERCRnNoUHJQZ1A5bDktM3F1MXdJR1kzVFNWWC1ncVFQLUtuaXFCUVhpN1VoTXNBVlJSUEVXNTNvVEU4bTB1V3hEVTlPVFRjWVZXZEplSXNUVzZGVUHSAWZBVV95cUxNak9yQmkwTnVER2ZsRGduT3BPUUgyVjh0Y2N2RXBuNHo4VkI2RWNfZ2dpM0pzS2NFZkJRVXZoem9JT1B2RUJTOXctbWgzLXZGMUJ5RHJYTTJpeXlQZmhrTVJhWkJCWmc?oc=5",
+      "pubDate": "2026-12-31 23:30",
+      "ts": 1798727400
+    },
+    {
+      "id": "ed_80e30c6c",
+      "headline": "심상찮은 ‘AI 체르노빌 징후’… 정부-기업 준비돼 있나",
+      "source": "동아일보",
+      "mediaGroup": "major",
+      "mediaGroupLabel": "종합지",
+      "topic": "ai",
+      "topicLabel": "AI·테크",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MSDVSR29WYTdyNEZpM1Bhb2tvekQ3WEZxaTFkc1lsdzg1T3FBVTRCNXhkMHVRQllveXp0aVA5cFdVckZPbHVHMGM2SVJMM255c1Bia2J0aEthcXB3eDIwdmUxM3pLbHhjQUZvTkFBcDVHczVwWlHSAWZBVV95cUxPNUt2RVBtVUI0ajlWcXppSkNzbHIzR3VIOWxFeUpET1BSVl9qaG1CcHc4Nms5a0N6TFdIQ2VfR1padlBFSllfaGMyM0g2cV9nSmlqVnBFbHd5UWhiSnpTWkl2SHNPNHc?oc=5",
+      "pubDate": "2026-12-31 23:27",
+      "ts": 1798727220
+    },
+    {
+      "id": "ed_f6e8873c",
+      "headline": "시민의 삶이 나아지는 새해",
+      "source": "경향신문",
+      "mediaGroup": "major",
+      "mediaGroupLabel": "종합지",
+      "topic": "society",
+      "topicLabel": "정치·사회",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Z1N3UE1CT2s1SlNlZTZNNXU2MkRXeE1GdlRGWnZmajhKcWlqUmU5SlhfdmszaVRNZUdweG05dGJDdHpsS2l1YnRlaFJaWHdLOFJTaS1YU0p4Z9IBX0FVX3lxTE5aQTBiVExYZmxHTFExUUpvQ1IyaG9lSTNrZGlrRFhuM1hUaXBMTWpKVnJjYzU3Ulo0N2VFazZReEV4VW9DeW4wc2V4Sko2TDRNa3lmb1JDcmxfWHYzZkNv?oc=5",
+      "pubDate": "2026-12-31 18:45",
+      "ts": 1798710300
+    },
+    {
       "id": "ed_ec8d2db6",
       "headline": "9조원 AI 승부수, 기업엔 자율 주고 정부는 속도 내야",
       "source": "아시아경제",
@@ -1870,6 +1921,18 @@ window.__BRIEFING_DATA__ = {
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1palFSLWVTbVJld3ZSMWxFbmdPVFFiMzU0WTc3U2lsVWkzZHg1VHBqR0YwQm1vaUYwd0JHTHpwMVZmWEhBYkhVVTY2eW9ZRGhESnB4cVRiTVM4RGRpZUxVTw?oc=5",
       "pubDate": "2026-12-31 10:35",
       "ts": 1798680900
+    },
+    {
+      "id": "ed_aeacbed2",
+      "headline": "❙ 현금 지원과 증시 상승만으로 민생을 살릴 수 없다",
+      "source": "뉴스앤넷",
+      "mediaGroup": "other",
+      "mediaGroupLabel": "IT·기타",
+      "topic": "econ",
+      "topicLabel": "경제·금리",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XTFVFY0pmMXVlWFFjTTZCeG1NanBLMzdzSFRrQlhnc04zLVIydVJIWXdxLVJtS2ZJWllzSmZHdTd6YVdQb2F2N0F6UUh3d2NvLU0tRzZKbnNVRUVBYW8zaGlnYjdqLXgxZVE?oc=5",
+      "pubDate": "2026-12-31 09:02",
+      "ts": 1798675324
     },
     {
       "id": "ed_c8576092",
@@ -1884,18 +1947,6 @@ window.__BRIEFING_DATA__ = {
       "ts": 1798671029
     },
     {
-      "id": "ed_6428d277",
-      "headline": "충남, 거쳐가는 관광에서 머무는 관광 대책 필요",
-      "source": "충청투데이",
-      "mediaGroup": "other",
-      "mediaGroupLabel": "IT·기타",
-      "topic": "society",
-      "topicLabel": "정치·사회",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fcjg3ZkhzbU9XeXE3WGxOUGhPUGVQcW5RRTFvclpjOGNrX2xDSFY0SzFVaXpQNlRvU3FhbXZNSzJDWHZGVXBzNWpmX1ZuNms2UE45aXlvd1ZBQ291d1R3WlhLbzEtN2tEbU44b1l3?oc=5",
-      "pubDate": "2026-12-31 06:00",
-      "ts": 1798664400
-    },
-    {
       "id": "ed_39cf096e",
       "headline": "서민 자영업자에게 너무 고단했던 丙午年 한해",
       "source": "충청투데이",
@@ -1904,6 +1955,18 @@ window.__BRIEFING_DATA__ = {
       "topic": "society",
       "topicLabel": "정치·사회",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZY1l2aUVhT1NUM2U5TUFfSUlQbEd2a0ZvbzRjWU96SFRrc2VXOHpXX2c5YVJkZVdJZFZGR0w5VlA4TXFubGFEbGVsUzFwR2tWZXNHRE9kNTRtQW5kdTdJaVYxS3l0NGJON0F4aEd3?oc=5",
+      "pubDate": "2026-12-31 06:00",
+      "ts": 1798664400
+    },
+    {
+      "id": "ed_6428d277",
+      "headline": "충남, 거쳐가는 관광에서 머무는 관광 대책 필요",
+      "source": "충청투데이",
+      "mediaGroup": "other",
+      "mediaGroupLabel": "IT·기타",
+      "topic": "society",
+      "topicLabel": "정치·사회",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fcjg3ZkhzbU9XeXE3WGxOUGhPUGVQcW5RRTFvclpjOGNrX2xDSFY0SzFVaXpQNlRvU3FhbXZNSzJDWHZGVXBzNWpmX1ZuNms2UE45aXlvd1ZBQ291d1R3WlhLbzEtN2tEbU44b1l3?oc=5",
       "pubDate": "2026-12-31 06:00",
       "ts": 1798664400
     },
@@ -1927,7 +1990,7 @@ window.__BRIEFING_DATA__ = {
       "mediaGroupLabel": "종합지",
       "topic": "society",
       "topicLabel": "정치·사회",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SN1VjcGxBcjNuWkhkbGNHVVJMQzR3M0dUbUU4ekh1YmZxSzBSUURpZnAwenJYOWdhUWtPZkRCbTFoQ3RWZi1tWkVOTldtaHR5VklTSGVSeWJEc3BtVmR1MEJSTVpONDFpTlJF0gFmQVVfeXFMTUk2VTloMk44cEo2RmFOdHFIQnRXTS0ybDZsR1VEalhVbFBRYTliSk54Q1A5S1FKZkZITlVQRFozTVhsNUlISWs0emVaa3FkRkFrTW5ZYzhRcGh4M2hOcUI1OVJOQ09n?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6enhkMXo4NU5VTUVLRk9mWG51RC1pSmgyWUNDX1I3OXJ2Nnk3bDlMU0ZISGpTeUpVZnNJVThaMW9DTTk4TWVONnY4S2VHMXJBdng3NTdMcWpaLTRaRGhST2NkUTFDc0l2TEZsc0lQNkRZY0stWGfSAWZBVV95cUxNSTZVOWgyTjhwSjZGYU50cUhCdFdNLTJsNmxHVURqWFVsUFFhOWJKTnhDUDlLUUpmRkhOVVBEWjNNWGw1SUhJazR6ZVprcWRGQWtNblljOFFwaHgzaE5xQjU5Uk5DT2c?oc=5",
       "pubDate": "2026-12-30 23:30",
       "ts": 1798641000
     },
@@ -1954,6 +2017,18 @@ window.__BRIEFING_DATA__ = {
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZFF5OTZtRDU4cWVmZ2pTSkh2U2ZPMk9xUXZJZ0E3LXNSdUZUcjNWeEl3UlZ1czVqTkNHb2J4RFRqMUMyUnp6ZGV0R0Rvc2ttUldJWWpEdm1fZ9IBX0FVX3lxTE9jYnFUc2hpdG1WaXdzVjJvdU5Zald2NnFMa3htWmlKMnM0MjFOMmNUZE1STW9FWlpPa1RkcGhIZ2o3MmtzMEFxaE5NX2lYeEgxNWpXanBnUHNtYkYyYUNz?oc=5",
       "pubDate": "2026-12-30 19:50",
       "ts": 1798627800
+    },
+    {
+      "id": "ed_ef7a658b",
+      "headline": "김정은 ‘핵 집착과 한국 적대’, 새해에도 입구 찾기 힘든 한반도 평화",
+      "source": "경향신문",
+      "mediaGroup": "major",
+      "mediaGroupLabel": "종합지",
+      "topic": "society",
+      "topicLabel": "정치·사회",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PNGRadzdTNWhWSFB5ZHVmcEM1bTNxVlhNc0lUNDJMU3NEVU9vWmJhcTJmU0pBU2lfeGJTeEpZaFgtc0lNaElUcGl0a2lEck9TQU1oUDFPdmdHd9IBX0FVX3lxTFBialFuUEFDcTVpNVIwNzVoRWFnT1VZZDhUMmE3TzNxVzRQeVkycXdiSWRXWTVKS0RhZzh0a1lRdGR2SXRqRFBZbmIwYmxKS0RYajducEZ5bUNYMHNrTV8w?oc=5",
+      "pubDate": "2026-12-30 18:47",
+      "ts": 1798624020
     },
     {
       "id": "ed_eca836b5",
@@ -2014,18 +2089,6 @@ window.__BRIEFING_DATA__ = {
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QM3gtQ2JWOUplSGtoQ21zWFJFdENqYjc5aklGX0VEUU5WRERvV0lySkxUX2djVVVpZTF3YWZ3MTdJNVhrcUg5M3c5WEJaSU9VUWw0ckd3?oc=5",
       "pubDate": "2026-12-30 00:24",
       "ts": 1798557840
-    },
-    {
-      "id": "ed_a6b42a68",
-      "headline": "\"탄핵 찬성하면 가점 준다\", 공천 노예 취급받는 與 의원들",
-      "source": "조선일보",
-      "mediaGroup": "major",
-      "mediaGroupLabel": "종합지",
-      "topic": "society",
-      "topicLabel": "정치·사회",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWhqUEZoUWp5VXcxMm51WG9QcUtOSElQUlc3aE8tYjg3WFJQSldHMGthLXh0SzU0VHZEOEQyOGo2QUZmaGctaVdnN195TWk0YTNDbllkZ1FERF9QNGw3RFBKb1ZXUHZuOUFfOE9ycFVOMXlTSHpNa1ZaQloyZ1gwajNRc0pxdw?oc=5",
-      "pubDate": "2026-12-30 00:10",
-      "ts": 1798557000
     },
     {
       "id": "ed_c4004851",
@@ -2095,9 +2158,9 @@ window.__BRIEFING_DATA__ = {
       "mediaGroupLabel": "경제지",
       "topic": "ai",
       "topicLabel": "AI·테크",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hbmpBSk1jQ2w1dmRNX3lpa2dKdXpCVjBOMnVXUm0yd3NKNHY5M3dBU3VEdmZUVkRaZVdQNzM2NDI3MU5GWUNQTkVvNkhVTmcwUFpQT0E2UzdZbm95WDZzVg?oc=5",
-      "pubDate": "2026-12-29 11:00",
-      "ts": 1798509600
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGRITFl3bGtsT2dSVlBxc2hhNXdIbk9kZnNBQXR0TzdaYjRmS3E2eEVCQl8ta1BCUEhFb2VicjIzSy16cndvUUZGR2VBN0FXREhQY1ZlNTdnLWtteTBXM0VydXlQbUl3Q3phLXhRZUI5YVluMFA2TFhVdy16bUV4XzZB?oc=5",
+      "pubDate": "2026-12-29 11:11",
+      "ts": 1798510276
     },
     {
       "id": "ed_e01f9968",
@@ -2124,18 +2187,6 @@ window.__BRIEFING_DATA__ = {
       "ts": 1798488006
     },
     {
-      "id": "ed_eb337666",
-      "headline": "트럼프의 불법적 쿠바 공격, 단호히 규탄한다",
-      "source": "한겨레",
-      "mediaGroup": "major",
-      "mediaGroupLabel": "종합지",
-      "topic": "society",
-      "topicLabel": "정치·사회",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdklfZ1V4Z0dhMHJwMWROMktTbzMyRmpOYUV6a1k1MHJhZS1ENlR3aGFka3dHMTBMM0xnOC1qYkxJdkg4RWpWb1Zlcm5tZXNVNEk0bWtzcDNrQVFyMVVOUzVkdThjY25aVUE?oc=5",
-      "pubDate": "2026-12-28 19:33",
-      "ts": 1798453980
-    },
-    {
       "id": "ed_2183445c",
       "headline": "미 의회도 초당적으로 반대한 트럼프 정부의 쿠바 공습 규탄한다",
       "source": "경향신문",
@@ -2160,18 +2211,6 @@ window.__BRIEFING_DATA__ = {
       "ts": 1798449000
     },
     {
-      "id": "ed_fa3f804e",
-      "headline": "고성능 GPU 中 유출 엄단해야",
-      "source": "전자신문",
-      "mediaGroup": "econ",
-      "mediaGroupLabel": "경제지",
-      "topic": "society",
-      "topicLabel": "정치·사회",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCdVZ6TVZuSXJWT0dMek9rS1g0MDhvLXJJSmVPR1ZVUnFmZGtlTmlJVWJ5WlJOLWtoZF9YdDJMQ0NKOWdjM1Zfd1gxcjRGUQ?oc=5",
-      "pubDate": "2026-12-28 16:30",
-      "ts": 1798443000
-    },
-    {
       "id": "ed_cbb288f3",
       "headline": "한은 이전이 행정수도 완성이면 경제수도 완성은?",
       "source": "경기일보",
@@ -2182,42 +2221,6 @@ window.__BRIEFING_DATA__ = {
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcjFmclhNTXRlOFdubllBWWJkRHVFM0Z4eFVmMTBDemgwcGU4c25wYmEzbGs5d3ZRbkExd1pNbkFRSmI5V3FleXRHQkx1cXNwdjUxY1RKYmNGZVk?oc=5",
       "pubDate": "2026-12-28 03:04",
       "ts": 1798394640
-    },
-    {
-      "id": "ed_60366657",
-      "headline": "장탄식으로 끝나는 증시, 책임은 누가 지나",
-      "source": "중앙일보",
-      "mediaGroup": "major",
-      "mediaGroupLabel": "종합지",
-      "topic": "econ",
-      "topicLabel": "경제·금리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Dem4yX0lrRFFfSUFINVZDbUliZWJuM2tSWEExWXZvUFo0NmV0VTlxWDRzdlQtNUpNZmJNZnBlU1VjclRfUVJjckhUZW5NYXBRSHlva3h3?oc=5",
-      "pubDate": "2026-12-28 00:26",
-      "ts": 1798385160
-    },
-    {
-      "id": "ed_6191f5aa",
-      "headline": "AI로 얼굴까지 훔치는 北 해킹, 안보 차원서 대응해야",
-      "source": "세계일보",
-      "mediaGroup": "major",
-      "mediaGroupLabel": "종합지",
-      "topic": "ai",
-      "topicLabel": "AI·테크",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZYmFmRGhaaTBVcWdIWXlaVFRIaHFtbEJrMzY1cFpzWFB4RTZ6VmQySExaUXFDcksxdTdVQXNfQTBhTUFQOU93aDEzUnV5TjBzM1VyTEZablPSAVdBVV95cUxOMEZCYzNEaUtHVHFGTjNVcnlpZzJ0TE9fV1FmRXJoLUNMT3k1Q196cFpUR1dWMENkbGl6TmxzbGdQeFhoX3d0Z3JmZDNrcEZSbDZCR0dUcWM?oc=5",
-      "pubDate": "2026-12-27 22:10",
-      "ts": 1798377006
-    },
-    {
-      "id": "ed_416f9e5d",
-      "headline": "“국가시험 AI 커닝 의심 8901명”… 엄두도 못 내게 발본색원을",
-      "source": "동아일보",
-      "mediaGroup": "major",
-      "mediaGroupLabel": "종합지",
-      "topic": "ai",
-      "topicLabel": "AI·테크",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vQUNOQXFSVXd4cnEzb1Z1MEhtcVhDcDFpaUthSmU4bDBRaGZhSHVQeXA2UjRTaEd4QXduSlpCLTNJcWw2Qk9wbXpIcTVsSERLNTEtT0ZrMEZwX2RPTXJEc3ltd1V0SjB6Sy1uejdwdzVnQjBfMFHSAWZBVV95cUxNUlhaWXFMVFI0QXpLUURRcFpXdUFDUy11S095bnl0OXVpcWNEZTdNNTdfNWZ1R3l6dzMwek5lUUNrWDRwTVF4d0NtRWltYWtoOGpzaDFSaDFLcmZhT2FrSUptbktINXc?oc=5",
-      "pubDate": "2026-12-25 23:27",
-      "ts": 1798208820
     }
   ],
   "errors": []
